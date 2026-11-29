@@ -3,6 +3,11 @@ import re
 import requests
 from playwright.sync_api import sync_playwright
 
+try:
+    sys.stdout.reconfigure(encoding="utf-8")
+except Exception:
+    pass
+
 # Başlangıç domain mantığı (Adres engellendikçe sayaç otomatik artar)
 BASE_DOMAIN_PREFIX = "https://taraftarium"
 BASE_DOMAIN_SUFFIX = ".xyz"
@@ -77,7 +82,26 @@ def get_active_taraftarium_url():
     return f"{BASE_DOMAIN_PREFIX}{START_INDEX}{BASE_DOMAIN_SUFFIX}"
 
 def extract_cdn_from_player(active_url):
-    """Bulunan aktif adrese Playwright ile bağlanıp GERÇEK yayın CDN adresini yakalar."""
+    """Bulunan aktif adrese göre GERÇEK yayın CDN adresini yakalar."""
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36'
+    }
+
+    # 1) Öncelikle kanal sayfasındaki CONFIG.baseUrl değerini oku (en güvenilir yöntem)
+    try:
+        channel_url = active_url.rstrip('/') + '/channel.html?id=patron'
+        print(f"[+] Kanal sayfası okunuyor: {channel_url}")
+        res = requests.get(channel_url, headers=headers, timeout=10)
+        if res.status_code == 200:
+            match = re.search(r"baseUrl\s*:\s*['\"]([^'\"]+)['\"]", res.text)
+            if match:
+                cdn = match.group(1).rstrip('/')
+                print(f"[✓] Gerçek Yayın Sunucusu Yakalandı: {cdn}")
+                return cdn
+    except Exception as e:
+        print(f"[-] Kanal sayfası okunamadı: {e}")
+
+    # 2) Yedek: Playwright ile ağ isteklerini dinle
     cdn_domain = None
 
     with sync_playwright() as p:
@@ -89,15 +113,13 @@ def extract_cdn_from_player(active_url):
 
         def handle_request(request):
             nonlocal cdn_domain
-            # Eğer daha önce doğru yayın adresini bulduysak tekrar değiştirme (reklamlara takılmasın)
             if cdn_domain:
                 return
 
             url = request.url
-            # YALNIZCA gerçek yayın m3u8 uzantısı veya patron akış isteği geldiğinde yakala
             if "mono.m3u8" in url or "/patron/" in url:
                 match = re.search(r'(https?://[a-zA-Z0-9\.\-]+)', url)
-                if match and "taraftarium" not in match.group(1):
+                if match and "taraftarium" not in match.group(1) and "patronsports" not in match.group(1):
                     cdn_domain = match.group(1)
                     print(f"[✓] Gerçek Yayın Sunucusu Yakalandı: {cdn_domain}")
 
@@ -106,15 +128,12 @@ def extract_cdn_from_player(active_url):
         try:
             print(f"[+] Playwright ile siteye giriş yapılıyor: {active_url}")
             page.goto(active_url, wait_until="domcontentloaded", timeout=20000)
-            
-            # Oynatıcının (player) tetiklenmesi için biraz bekleyelim ve tıklama simülasyonu yapalım
             page.wait_for_timeout(3000)
             try:
                 page.click("body", timeout=2000)
             except:
                 pass
             page.wait_for_timeout(3000)
-
         except Exception as e:
             print(f"[-] Playwright Hatası: {e}")
         finally:
