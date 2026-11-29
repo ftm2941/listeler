@@ -64,8 +64,10 @@ CHANNELS = [
     {"name": "TJK TV", "logo": "", "group": "Yarış", "path": "tjktv/mono.m3u8"},
 ]
 
+KNOWN_GOOD_CDN = "https://g1b.d72577a9dd0ec74.cfd"
+
 def get_active_taraftarium_url():
-    """Sırayla taraftarium1087.xyz ... adreslerini kontrol ederek ilk aktif olanı bulur."""
+    """Sırayla taraftarium1087.xyz ... adreslerini kontrol ederek yayın CDN'i (baseUrl) içeren ilk aktif olanı bulur."""
     headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36'
     }
@@ -75,11 +77,20 @@ def get_active_taraftarium_url():
             res = requests.get(test_url, headers=headers, timeout=5, allow_redirects=True)
             if res.status_code == 200:
                 final_url = res.url.rstrip('/')
-                print(f"[+] Aktif Taraftarium Adresi Bulundu: {final_url}")
-                return final_url
+                # Sadece kanal sayfasında GERÇEK yayın CDN'ini (baseUrl) barındıran adresi kabul et
+                try:
+                    cr = requests.get(final_url + '/channel.html?id=patron', headers=headers, timeout=5)
+                    if cr.status_code == 200 and re.search(r"baseUrl\s*:\s*['\"]([^'\"]+)['\"]", cr.text):
+                        print(f"[+] Aktif Taraftarium Adresi Bulundu: {final_url}")
+                        return final_url
+                except Exception:
+                    pass
         except Exception:
             continue
-    return f"{BASE_DOMAIN_PREFIX}{START_INDEX}{BASE_DOMAIN_SUFFIX}"
+    # Hiçbiri uygun değilse son bilinen iyi adrese dön
+    fallback = "https://taraftarium1091.xyz"
+    print(f"[!] Uygun adres bulunamadı, yedek kullanılıyor: {fallback}")
+    return fallback
 
 def extract_cdn_from_player(active_url):
     """Bulunan aktif adrese göre GERÇEK yayın CDN adresini yakalar."""
@@ -146,8 +157,8 @@ def build_m3u():
     stream_cdn = extract_cdn_from_player(active_main_url)
 
     if not stream_cdn:
-        print("[!] Özel CDN bulunamadı, ana domain kullanılıyor.")
-        stream_cdn = active_main_url
+        print("[!] Özel CDN bulunamadı, bilinen iyi CDN kullanılıyor.")
+        stream_cdn = KNOWN_GOOD_CDN
 
     print(f"[✓] Tam Doğru Yayın Sunucusu: {stream_cdn}")
 
