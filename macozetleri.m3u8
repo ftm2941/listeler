@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="superlig_besiktas-1-1-galatasaray-mac-ozeti" tvg-name="Beşiktaş Galatasaray" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515853.jpg" group-title="Süper Lig Özetleri",Beşiktaş Galatasaray (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/3/4e/1909/ligtvcomtr_tauri_ozt_20262027_13_bjk_gs_30kas_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_goztepe-0-1-trabzonspor-mac-ozeti" tvg-name="Göztepe Trabzonspor" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515858.jpg" group-title="Süper Lig Özetleri",Göztepe Trabzonspor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/4/f0/f774/ligtvcomtr_tauri_ozt_20262027_13_gozz_ts_13h_30kas_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_corumspor-0-1-kocaelispor-mac-ozeti" tvg-name="Arca Çorum FK Kocaelispor" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515860.jpg" group-title="Süper Lig Özetleri",Arca Çorum FK Kocaelispor (Maç Özeti)
 https://dt-vod-beinsports.akamaized.net/1/25/01af/ligtvcomtr_tauri_ozt_20262027_13_cor_koca_29kas_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_eyupspor-1-5-istanbul-basaksehir-mac-ozeti" tvg-name="Eyüpspor İstanbul Başakşehir" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig Özetleri",Eyüpspor İstanbul Başakşehir (Maç Özeti)
