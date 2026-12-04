@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="superlig_galatasaray-3-2-caykur-rizespor-mac-ozeti" tvg-name="Galatasaray Çaykur Rizespor" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig Özetleri",Galatasaray Çaykur Rizespor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/9/9d/4bfe/ligtvcomtr_tauri_ozt_20262027_14_gs_rize_14h_4ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_besiktas-1-1-galatasaray-mac-ozeti" tvg-name="Beşiktaş Galatasaray" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515853.jpg" group-title="Süper Lig Özetleri",Beşiktaş Galatasaray (Maç Özeti)
 https://dt-vod-beinsports.akamaized.net/3/4e/1909/ligtvcomtr_tauri_ozt_20262027_13_bjk_gs_30kas_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_goztepe-0-1-trabzonspor-mac-ozeti" tvg-name="Göztepe Trabzonspor" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515858.jpg" group-title="Süper Lig Özetleri",Göztepe Trabzonspor (Maç Özeti)
