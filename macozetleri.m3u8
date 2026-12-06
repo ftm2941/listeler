@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="superlig_bsb-erzurumspor-2-2-kocaelispor-mac-ozeti" tvg-name="Erzurumspor FK Kocaelispor" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig Özetleri",Erzurumspor FK Kocaelispor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/1/8f/bf17/ligtvcomtr_tauri_ozt_20262027_14_erz_koca_6ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_amedspor-1-1-corendon-alanyaspor-mac-ozeti" tvg-name="Amed Sportif Faaliyetler Corendon Alanyaspor" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig Özetleri",Amed Sportif Faaliyetler Corendon Alanyaspor (Maç Özeti)
 https://dt-vod-beinsports.akamaized.net/e/12/b245/ligtvcomtr_tauri_ozt_20262027_14_amed_ala_14h_5ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_istanbul-basaksehir-2-2-fenerbahce-mac-ozeti" tvg-name="İstanbul Başakşehir Fenerbahçe" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig Özetleri",İstanbul Başakşehir Fenerbahçe (Maç Özeti)
