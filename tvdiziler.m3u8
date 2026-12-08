@@ -1,55 +1,59 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="tuzlu-kahve-14-bolum-izle" tvg-name="Tuzlu Kahve 14. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/cover/tuzlu-kahve.jpg" group-title="Yeni Bölümler | Tuzlu Kahve", Tuzlu Kahve 14. Bölüm
+#EXTINF:-1 tvg-id="anne-yarisi-11-bolum-izle" tvg-name="Anne Yarısı 11. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/anne-yarisi.jpg" group-title="Yeni Bölümler | Anne Yarısı", Anne Yarısı 11. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://redirector.googlevideo.com/videoplayback?expire=1796740925&ei=3cIXa7HyMLXK8uMP1prRsA0&ip=2a02:3032:8c:4f2b:3050:b2ff:fe6e:a75&id=o-AK50p2tI0FhHXnxW_Ul_R5uc2v8d6HXXni4jrN4fXH46&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=823&met=1796719325,&mh=Vw&mm=18,29&mn=sn-uxax4vopj5qx-cxgk,sn-aj4g55-5o&ms=aub,rdu&mv=m&mvi=11&pl=51&rms=aub,aub&pcm2=no&initcwndbps=2096250&bui=AZFAFb9PSvueyVjiICxRVYMGHgIVggUwTfhIYYcCiy84vENNCiDzSokhs-leFtQ34aFMQ7NgI1AjYULw&spc=nfZ8ZlIVpWoUp-zdyBQDKC8_xdeNrB2EQ1aEUW76qQEYn4WpGYhoRvZzkpOg4EYanvdh&vprv=1&svpuc=1&mime=video/mp4&ns=6WvrDrRzhNtfOh965qH-81ka&rqh=1&gir=yes&clen=6633658&ratebypass=yes&dur=94.621&lmt=1796670000736331&mt=1796718807&fvip=3&epbp=1&fexp=51565115,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=5538234&n=FSDDOe_-l2Ixgw&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRQIgQfN5YeYDxYgelYdup4ytgS7vhBo2aVKzlRS3r8GFHYgCIQCQbugvSys5c6rGh7n_6Xhtg7OrXk5TacybhhUWA1LvDw==&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps&lsig=APaTxxMwRQIgEc0L7cd1iG8xxaaHPaDkYes0jpIK5uLYlJA2O2vZT8ICIQC-QhsZMcOScEHoZ4IDXDn2l8-jOoTW-90cYpiX2u__ig==&pot=MpgEY0K_nUp2y3VjCgUJ2dWYsdq6FbXeB3CV_QFycIj9328GWLmwKg9AViY-kFOnpcj-jZj-2qUaNbqnayVUoapyFZ3DmrmGxpneZegwKRaQLSjX29RL1NLO4cIKJryj5yaI5Pf_wtxfMKWj6OvotEGmbTxJTgq0u54kGb8xTbwgzZLCQUwrS4S0k5UUmiTv-Rnuopt2wRdXWPs28UXQLY1hAD9WPNDH8KmVBfCR6gzJ0S-LuB3m_q2sZEAj7kYayj0s7F7JkzuCKkFUnzaZx4ffugUPk1_vqFe0EPx3ypRL_ES0eTN2IlfLpIW_eZSRKNvmU_zpxi3h7T9_oHNh_wbtbD3tWOeysjEx3Uxhbpmhy8oJftlTV6_1mwBc0kpGpTspKKv0c6oB1Yz6vRqst8MZEh-UyRc42mTge0JXy9kCnLNy1pxgW33grc-gang2xCJU-9r5fq72JW2mN723Yx_ZoM1xnH6ef3NBORnyLqU7esXzl_EY-vK5WGgBsYKg5X-97vgB4H5kwqpe-jgnYrM0yWe6YiW4c-FavjH-klEJWcSsurb6FAGPZfvdp6WbwHuYoRH4TSkPWdYKOhYMhYA-DlAh4xbfRzMDWe_2F-gDN7dih0BW0NSR86VzQ4-yYHQxfsCuf2VTdO-lpF5__5lwvMb9OkaURNgFNKatxCpwK8_vMZVkbb4glKgniHFJRaaz-t6DGNdgAx4=
+https://video.twimg.com/amplify_video/2130397379232722944/pl/z9ItqASsToofrnCh.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="susuz-yaz-2-bolum-izle" tvg-name="Susuz Yaz 2. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/susuz-yaz.jpg" group-title="Yeni Bölümler | Susuz Yaz", Susuz Yaz 2. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://tvdiziler.tv/vid/mp4/aHR0cHM6Ly9tZWRpYS5kdWhuZXQudHYvaGxzL1EvbG8vc3VzdXp5YXpfYm9sMl90bnQyL3N1c3V6eWF6X2JvbDJfdG50Ml8yNDAwLm1wNA==.mp4
+https://video.twimg.com/amplify_video/2130394698522968064/pl/llLD0E783kuyS5j1.m3u8?tag=29
 
-#EXTINF:-1 tvg-id="anne-yarisi-11-bolum-izle" tvg-name="Anne Yarısı 11. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/anne-yarisi.jpg" group-title="Yeni Bölümler | Anne Yarısı", Anne Yarısı 11. Bölüm
+#EXTINF:-1 tvg-id="mehmed-fetihler-sultani-94-bolum-izle" tvg-name="Mehmed: Fetihler Sultanı 94. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/mehmed-fetihler-sultani.jpg" group-title="Yeni Bölümler | Mehmed: Fetihler Sultanı", Mehmed: Fetihler Sultanı 94. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://redirector.googlevideo.com/videoplayback?expire=1796741175&ei=18MXa-SqL7ynw-AP_N2Z6As&ip=176.0.63.43&id=o-AJPWj5Mkdk8oe-tvmxSejNBbAPxMfRzOBTRWLtDSDBl0&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=668&met=1796719575,&mh=Pp&mm=18,29&mn=sn-uxax4vopj5qx-cxgd,sn-4g5ednks&ms=aub,rdu&mv=m&mvi=4&pl=17&rms=aub,aub&pcm2=no&initcwndbps=1857625&bui=AZFAFb-vLKcWKmsLs1z27wSEqw3ebn72MdxJRxmJmouYfrU0m4U702osHP0TE1oMxHsrqZ7h6jMWde2J&spc=nfZ8ZqIyBznVdb-UguUTmdRSRPEurG9UpKgKbxzFcesXqf2Mti2wUUo&vprv=1&svpuc=1&mime=video/mp4&ns=QACiDi9h5bPgvXK5EYS43lwa&rqh=1&gir=yes&clen=3187075&ratebypass=yes&dur=49.876&lmt=1796407423444872&mt=1796719044&fvip=2&epbp=1&fexp=51565116,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=5538234&n=cqaH7aUcwSAr5w&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRAIgdyVy8Q7fGPTFDy1GplWanUqqLg2rirV6hr0UHw8U7KECIF2hN1SrWOYMDv7WtPV-VgJ9YKo8leNQOqbSy51kVfyL&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps&lsig=APaTxxMwRAIgPgkmBYEWS6aLVhklOqcLeW5fNQMRBokg1XOfiDmy7PwCIF689azrGaUSUpCm8505MmhO1-tN0SkBgA-fug8Bivjj&pot=MpoEwB72BOD0Sb_AWpm8xsbKweW4nPvEfwYb90K3rfRmNwR4l2N2HEUQNspn_qVUwGvF7pT3aohEneQ0xnEdiX-ldhHhipy7wt6L9f7AA9Gsq4ghBL7yNdT-b_yHts-vJ0QhhuAbITJiULEMaZeFq3oFxGaeCk8mmFy5J9G-7XZLB0Sabxl6ezt8emN86Eq3t50w8YbtuLlChs4HZsHCye9dipixmM382iiw8Ysjd342XMHtbVYMJMz66XIQc6bSvQ1PETyF0gI_1R6qO2icjGb50NTk6jhZvzijnm3DrOVAhSI7KWrUz4sw0zuwN2KmILz231TupNBYb8CPPG5QRIeyGfnL1nhfWiGlVdRIk4slKVfUNqlNkY7yA6uDLFpQsv5epNgBqGYf8_0ejJYZdqSajL6y01MA50uVn79ygvn7TPnO__lNLj4LFAqBConvZCeC7bfIYKRbEPO3L_yBHT2Y0fbk3ZOlcgg4u8j91mU2N2sBcipeg2oB783JZ4sSAwIllfcMoxr8PN7N-z6b3J47xJYEmmzmey05QBXyqK-ytJRlThB_m2w6CzNxokS_CSmankETPIxQmGdbWHsV5Th044j79eoAF9aW9yts34SiyuNCutQVW-KhUD46E6nUvqdKiKXjbHRIxCaXffCMDmZmgK-qXWxXde-t2muKh_nHiqabx1fNtRwbepPHLDH8K76sRKiP22XOn9oPDA==
+https://video.twimg.com/amplify_video/2130391097641689088/pl/awqlCeWgeEyo_FfK.m3u8?tag=29
+
+#EXTINF:-1 tvg-id="tuzlu-kahve-14-bolum-izle" tvg-name="Tuzlu Kahve 14. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/cover/tuzlu-kahve.jpg" group-title="Yeni Bölümler | Tuzlu Kahve", Tuzlu Kahve 14. Bölüm
+#EXTVLCOPT:http-referrer=https://tvdiziler.tv/
+https://video.twimg.com/amplify_video/2130391061541380097/pl/d0uT-9RvoEnN35dO.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="masterchef-2026-172-bolum-izle-8-aralik" tvg-name="MasterChef Türkiye 2026 172. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 172. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/7174df8ed5ec7a9c6de34ea43ce54977cc2a605117f8733475d2f377be36a5b6/6b17e8c4/U4VWMC1PafY120tFqOpEj8u2fq37-d6jsRI6QDFxFkNVFr8wfwEqdtnUw9iwgcX_Nky3GgZ3c2TiOiaMR_1RQA%3D%3D?uid=0&filename=Mas172Frg.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=62340010&hid=fccb0c15cf5defca6bd58313831e21b5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0039f7c01be94e041eae7cf700609ef9
+https://video.twimg.com/amplify_video/2130372318140534784/pl/e0ShPBKPEJsdjVQV.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="menekse-2-bolum-izle" tvg-name="Menekşe 2. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/menekse.jpg" group-title="Yeni Bölümler | Menekşe", Menekşe 2. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://redirector.googlevideo.com/videoplayback?expire=1796741796&ei=Q8YXa7jXPOXX0u8PlKLI2Ao&ip=84.15.223.144&id=o-AO7_gEsvbLeUP7l29Nwc2TCJNEEPTSF1ebpt4sI965wn&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=358&met=1796720196,&mh=W_&mm=18,29&mn=sn-cpux-gpms,sn-aj5go5-53&ms=aub,rdu&mv=m&mvi=1&pcm2cms=yes&pl=24&rms=aub,aub&pcm2=no&initcwndbps=1959125&bui=AZFAFb-T1sTdKZVfj1WlWrQytS0h_m6b-y7bn0L0BaIHVUVHp3hO6N9tDpVI863_TZshnamY155BRGWp&spc=nfZ8ZuCkbRAvXMexIigdlmHVCBlmLyj_5PJkwq3Wca3nkO5MaopxlU39oVav0Y9-AvrT&vprv=1&svpuc=1&mime=video/mp4&ns=zyrTrfODn7B4aD-D_tRT3Msa&rqh=1&gir=yes&clen=3362003&ratebypass=yes&dur=48.297&lmt=1796664472720811&mt=1796719768&fvip=2&epbp=1&fexp=51565116,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=5438234&n=R-VBhEHTzXqVZw&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRQIgMkWrfAIP7XECMhc5iWDdxuivyumIWOtPadNsQECvL_4CIQCzvjDfD6i_Q5a3r3wfeJpDMcyhUAfqNxaqLMQJwbep2Q==&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms,initcwndbps&lsig=APaTxxMwRQIhAN4_A_u0dyKQ4FOr6PQbx6waG9gSqg2pUeN68gol8agwAiBUoXFkyxKhW8YLiOrTj5HQnjtkJgGbG_McNF1dMUALqw==&pot=MoQFT8DZo3lBMiJPhIH5gsXC8493WPwFyxfjLzNPooW5oz6-os2qbFd8YYMuFduGuqL3Yia6Qj5NnPfsi7Et2eEw_uOelWY7VJtEcIUkDkBqclKJ0TpwhislkeuCxdlaM4HdQJzAZicKq7rmqo0v7uBa2Moe9zqGY2Kf5yS3QB7e7Y4lSte6uq2g-dNw19ZmNkCklYIyuyTgyy-VNaqJ9jX-CBee5nGfuqaGxXHyo7UyHNyke3_WgSP5bOChqdMdCmVfkTvZn1_rtXwAsV7Kd3i8eZkYMox82F19Yrco-X6Ue65Ab4wGid0qJFIAfccrENdmJD3CyG8PHHZ1R3aREDEK-alD2sK4oL_Abv_QajMNyhwc-u-ZtC9UaTqHHQpSrAdxZhjc3X9ZNbGgXN0nkfCpIViQ42seX5TLb80GBnASPDC7Tp__Q2zrxfQr5nWwLyJclgtEO5dvo2rz3tjy4IFG5mbT4PlHhL7EUn4kxTw0IdAv-ss1A6ad7WpOi5DMdyViPBFKHirR-sHilci3KtDKQcbmeLwvgtU4gCh37u2NJ8_ZErVGiyd6Va3VMQrH1VpsQ4UeGtNN7ONnztezYVmk1Pjljs5E1qLnFkq97V0PcUDUB_iDh4b6g5a868akoHn7LUNDMpIau1UqSa37l9KwRj1jxMW6l7HzxhTFTdrshfPTQ8ZI_Vtf-SGPbbVZF_lj8bH7h19vocPTI2wReV2J85qkHEzg4Tx_akeWWavOvh5cJxtgPqgMnZZ-l-wv34VX2MRcA-NfZknePtWYwMgjrlXVRbVoJ_qQaDp22v1uH0c8GDPLfw7VFnYR8ZzvcKIOMmNSQi07XMNslWUjoX1DR5Vituw=
+https://redirector.googlevideo.com/videoplayback?expire=1796781173&ei=FWAYa-uuBayFhc4PjMSz0A4&ip=176.0.33.231&id=o-ANtgetAVOfzpjJ72oF0Q3a39xD4QqRwPRlnvG7iof83W&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=1096&met=1796759573,&mh=vK&mm=18,29&mn=sn-uxax4vopj5qx-cxgd,sn-4g5ednre&ms=aub,rdu&mv=m&mvi=3&pl=17&rms=aub,aub&pcm2=no&initcwndbps=1803625&bui=AZIlyCjz5NJdHu7dm7o9wxPdWTs2UBPQROHiesgEeK3S-51q9TgKCGuS_s2UZHduuiYgWNA5AXKjqYSf&spc=nfZ8ZgNmOsXJEQPqp9fsKKi_HKpLDEYvZmOz95O6qwZGMBNblfXXsbM&vprv=1&svpuc=1&mime=video/mp4&ns=2Yf9f6Lr22eVAi-qwXAwDR0a&rqh=1&gir=yes&clen=170326427&ratebypass=yes&dur=4226.589&lmt=1796720784649671&mt=1796758913&fvip=4&epbp=1&fexp=51565116,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=6309224&n=ycQUJs-yCDVKkQ&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRQIgZ8yRUiTmQpg9_Zd4Er-HnJr7qa0s8SgRqGmGGO9G29kCIQDPS-Wx00RigBQ7E26yMjRVDb40-dR1lqEgSZyN3p_oVw==&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps&lsig=APaTxxMwRAIgHesmhhw4eomwy2nWasQsUvLrRYgm9uiskqqyu3Gf93kCIGyuAl_M2RJeizTPaTz_3h5vicdg6e0JB_dP2b_2FFqR&pot=MpgE15fkE9keZczX035Xs8pgli3roeTURKd6tw-5Eg0hM-s_WfrFMP73Y_GUZeO5W6oelQL7fBKxpi2-vKAZhFmXWp7IAVBdXtHjKwKcV92vZkJXO0KRL6KshGG4chpfOHSODPJG7CjdlJXnWERXKTWAgIDLi2Lna5cFyHevtzE7oP6LqSAb1t2NGgyDFPk4ADtk69bauA5YaJ9JmiKaaubOaZ-bqhQlTNl_hxmKj2LhLabh3cU8nBpq5ZHXqfovjeVMGn3RCzkuylSNOh8gaeImQqn3qxnq70ch6znt5lPp3XfbZud4SUPn-q7YhrMpFtQm6jxyWmYTRimUz_3EQ9QP4TXavXWxA65uZ2_xqXANWeNc7R_3eEsuvq_RwAoUM_ZZtvAX4OcpEGB-dKOxhNdYE3WU_hn6eGrzkQeS-RXJO1a9jhxP7Z1ChiUgJdtLRMTqEAv1LVdNBW4nxWgFBPGhADrJojqEVnS7s_R-TeF6wpsm5s05qkLVy-BdEwi19QFiA1xBqYTasCThF5IROh0bzkcvF4erG6lW_ajNIYNNTZvg6SDCnEo3tWBrBQWDLuAKom3KiAkYP3EbKcHgI2Zc37ZIvr4cB1xa9v3bQOEAljZJazHTp0J-Ifw98eO_T0FxHeo5j4lOGqV8cbyGBqGA7wbtTG23bzoWF3juEvpIxjfWfxqpooe83drfAAdLT_b0bU_AjxpDjg0=
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-73-bolum-izle" tvg-name="Kalbim Sana Emanet 73. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 73. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://redirector.googlevideo.com/videoplayback?expire=1796725429&ei=VYYXa77UBuqWhc4Pxumb4Qk&ip=176.0.16.250&id=o-AOpKLm0kI-KNeHE2O3OziQLRz-AAHmc2MlfiDeAqNvaT&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=272&met=1796703829,&mh=A9&mm=18,29&mn=sn-uxax4vopj5qx-cxgk,sn-4g5ednkz&ms=aub,rdu&mv=m&mvi=1&pl=17&rms=aub,aub&pcm2=no&initcwndbps=2221750&bui=AZIlyCi7GPwgtirz3AUzwkKlJd5JCRnhIPn9GfRI4fc9NwLEue5xuIuf5Al4TBcg7tDAxc-i3zERWsl5&spc=nfZ8ZiVBjhv0vso_wmBp5eDbnZwf9bJB2KOt4c5yt6VZus2qnwa_SD4dTFVEMzgthlVk&vprv=1&svpuc=1&mime=video/mp4&ns=_CEnSOL83kKBe9tWG-XYUQca&rqh=1&gir=yes&clen=3325351&ratebypass=yes&dur=67.616&lmt=1796650707290324&mt=1796703440&fvip=3&epbp=1&fexp=51565116,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=5319224&n=WNPLquE1gse3PQ&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRQIhALTtnfAgUXF5A6EJMFlbSdhrpU1Y0wGcUQ26QxxF1RQrAiBHn2YkO0cBeG2tKvpoIJGNf9gQjQd6GrZN2UAwLlaO6g==&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps&lsig=APaTxxMwRgIhAPSeBxrGeUMwsJUTma280EYLkp4isImyYXpIDScmFchBAiEAtuL0wtgF8KFvCFZPw8PXcNHlKx5jFhN8--2lbnl-Feg=&pot=MpgEX2A4Bh9mJS9fKCBwJTr2nFVHqZsv15L8kPEbJtkNuvLbtJXQ2L7dU_p2aODZuB0RewtR4vi1zzR1GfisQuwk8vYLQcUcz4vpfsYqzkJXt4IA8sfJabrf5BqpUYuO96F1fKUP0Hv0rbbzqVeAxIKSbHEpskV431Dtw5WesWUc6gQEUiislL-pd-3SKBzNMhX_shgF4ipOJgffvOEIMliMmnavkFhUN8_PuVq6Gd3PJjG4R6PWt8NxteVC7qUrg3DiEWko-RY629Ar7Vlv-MAJe5Ge3tv4iTcch9cUBkEo43ziv2Pgw9nGwGycDeEN0T1u6KjmYF_6OLR-J4v0MXPVnixZwq95Ngy1KRY6Qi-FhINUqcRO1j1Xo7B0ANs9Nafo2B_MR0AAl-sbKV3bXuWNWzInQX6eOrv4QAzO2FL6Hl9LgSj6u_5Rd5fJGJHl4GrEdvWnDrYQhL8ipK0Yw7I1NFVDUMk_cdA85qlzuAk9h9j4FVnFSuQm9CIQTdLRWX6DO_dmZD4ck-XLf76CRswK9dImC2NICbGcbrt-R7xXbUFwn5SftHGuFwc3WehlfeOCEUvnp5aYn9poK-LWmZwGlNb7ydXPi8F47XE40oAgPsWIhVXO1VDD0QFPzK2687i87nBZzDn1HNcn5ALAno9Y72kxgQRA1xQFCikcHmdrTdOhasACZuyWQ5W2jlQfTtuIThFoeZsWPfA=
+https://downloader.disk.yandex.ru/disk/307c195a9e64697f7d86bbbca6ff827391d29a150bc4b7aa85305113f9f70da5/6b188823/HFhweOk7XR0gGx__lDgdZO8FoXyx5TwpKOe5_Igv4KvVdQh8F6sLldz2CnOoAu4AFAdA1B87CS144PjUKZtlDA%3D%3D?uid=0&filename=KSE%2073.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=403412509&hid=146156ca56de224c832667a01ea8d5d5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=251d9b854a855f3289fd7a132d2fc76f
+
+#EXTINF:-1 tvg-id="masterchef-2026-171-bolum-izle-7-aralik" tvg-name="MasterChef Türkiye 2026 171. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 171. Bölüm
+#EXTVLCOPT:http-referrer=https://tvdiziler.tv/
+https://downloader.disk.yandex.ru/disk/86d7913b8a0100ee620049df6ba191b3ad636822c0433ccef74abffdeeb7f00b/6b188d80/HFhweOk7XR0gGx__lDgdZIlzTezc_p3dKPWg0r7DfiLP2sN2M7EjNjM4hecH1Kgo5SppNKJWcr-m0FJuH_YsDA%3D%3D?uid=0&filename=MAS%202026%20171%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3606852902&hid=99cf9f66297bb267116144de6497a3c5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=8efe18200d39aa1cf0884d54ef3727d3
 
 #EXTINF:-1 tvg-id="alti-ustu-istanbul-24-bolum-izle" tvg-name="Altı Üstü İstanbul 24. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/alti-ustu-istanbul.jpg" group-title="Yeni Bölümler | Altı Üstü İstanbul", Altı Üstü İstanbul 24. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://video.twimg.com/amplify_video/2130047357488136192/pl/V9cC_wJQ_0Me0x_N.m3u8?tag=29
 
-#EXTINF:-1 tvg-id="masterchef-2026-171-bolum-izle-7-aralik" tvg-name="MasterChef Türkiye 2026 171. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 171. Bölüm
-#EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://video.twimg.com/amplify_video/2130011793460269056/pl/liOZAg8K86-C0hK3.m3u8?tag=29
-
-#EXTINF:-1 tvg-id="evlilik-guzeldir-13-bolum-izle-full" tvg-name="Evlilik Güzeldir 13. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/evlilik-guzeldir.jpg" group-title="Yeni Bölümler | Evlilik Güzeldir", Evlilik Güzeldir 13. Bölüm
+#EXTINF:-1 tvg-id="evlilik-guzeldir-13-bolum-full-izle" tvg-name="Evlilik Güzeldir 13. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/evlilik-guzeldir.jpg" group-title="Yeni Bölümler | Evlilik Güzeldir", Evlilik Güzeldir 13. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://eu1.tabii.com/apigateway/pbr/v1/media/717174/717172.m3u8
 
-#EXTINF:-1 tvg-id="uzak-sehir-76-bolum-izle" tvg-name="Uzak Şehir hd 76. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir hd", Uzak Şehir hd 76. Bölüm
+#EXTINF:-1 tvg-id="uzak-sehir-76-bolum-izle-full" tvg-name="Uzak Şehir 76. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir", Uzak Şehir 76. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://video.twimg.com/amplify_video/2130042593534750720/pl/ho6Jvnt3llTtFt7Y.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="menekse-1-bolum-izle" tvg-name="Menekşe 1. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/menekse.jpg" group-title="Yeni Bölümler | Menekşe", Menekşe 1. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://redirector.googlevideo.com/videoplayback?expire=1796729301&ei=dZUXa5acI6KXhc4Pz7Tv6Qk&ip=176.0.20.171&id=o-AHjUBpL2iUqKRKpFNYmKjOtZ8ULwcPNMMbZBbA6asrBR&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=1048&met=1796707701,&mh=rc&mm=18,29&mn=sn-uxax4vopj5qx-cxgk,sn-u14g55-cc&ms=aub,rdu&mv=m&mvi=5&pl=17&rms=aub,aub&pcm2=no&initcwndbps=2123500&bui=AZIlyChcuah5MC8_g3F_mg6ctXNwsT5XCbIVp6lDgdTRH_YGu3BSUCbfS2eU5WTKLK9vRBNQM5pamlWD&spc=nfZ8Zp11bOhT64ETaea-8g1qWrAfba4C6q48gDv_xYCB58LM6vXlj7-VE3R10e3JAjl1&vprv=1&svpuc=1&mime=video/mp4&ns=3A5TrE17Hqq4emMW_VGkzoIa&rqh=1&gir=yes&clen=253405594&ratebypass=yes&dur=4351.651&lmt=1796672288349915&mt=1796707283&fvip=2&epbp=1&fexp=51565116,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=5538234&n=swut1WXb3ztp_Q&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRgIhAImPWS1sYzUcFs2qlIB4sjjviXmc3zSVb466TSsYxF6EAiEA62ecUZnwRGyvTIQtiyJK-P9b2NTmitZIWGEH6cckHtc=&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps&lsig=APaTxxMwRgIhAJNDUl2QmMtHK1IIe8tPl-ubYZ55iJokx3sunZsuzGOxAiEA2yKAL6HzBgqeakj-0AZwnAVzm-2vCcsqD1LR-ohl58M=&pot=MpgENK9aQSGLpjc05xYxuKAXDqPhZUZkvYNiol3j-lnNDGcavMU_4wpbjpcdbrZfZLuR9ywVNXyUCGwnArRWejOe-cUqTLXrMLdzyfsvWdaVKTtHsq2l9yaMVkDrZy7iUiDyykJeEq7l8gKOvi4FsBU-CgXRjgVoTl9j0oDCGPBNAa0qVh6B43EfhRbIyU1fG5sCQz_YPW4TpitZwS0K1AOz9BBTYFSE66GOnnBABF9lTePGZFhRE3bNYWGayKnbViqXjKx7DBq0x02GEWB2i-LgY6yloFDGAy5-txnef6k5B9qvutAYlfMlPI7xRgLhuoxr994vsfxCpaenMYYEE7qCK8IIWLs_6dsIQJb3poghjw1XQJzGUjZFm5G0mFDAd74TRaQv7lPPwAUAfDxV__IGZwM2A8984t_IIGZZSCVDMBxFvQsH1ZZ7WccxuZfyK_H9IV1aQ4ieuoxH-lVrICkuLnxQHe56xYpvAR5iyyywaWB3sSg5N-t3iXhae7PxJy_BtT6JAViM4azwcDdxJ3IdECaYoTvuzAKP_8BEh1oVPOZtt2qd7_eG3vLLqD6qxRzs_Lxk_24h9cOfgmHDdu6RMszzv74zsH0CBCwRnPHMh3PAHB2l4ROmZdYNWmonfzW9WMN5M9DaFIXu9RWjfAy498RpcG0Kq48Ut5QzENq2BL33Shu52ks8HHf_Ntx8ISq4uqiVucNYEeA=
+https://redirector.googlevideo.com/videoplayback?expire=1796779442&ei=UlkYa7alGMCep-oP75W8qA0&ip=176.1.229.105&id=o-AFv4IYt7dn3cBaY29C1j8Lvj9VV7vOP4RxE0KT_ZTUUU&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=1132&met=1796757842,&mh=rc&mm=18,29&mn=sn-uxax4vopj5qx-q0n6,sn-4g5ednz7&ms=aub,rdu&mv=m&mvi=5&pl=17&rms=aub,aub&pcm2=no&initcwndbps=1533000&bui=AZFAFb-xTmwKF581hegjCdrJTphado13uaN0bjbnprhB-rC1d5fzPrmXfmu7ZZzTkyUGw-MSANzGubET&spc=nfZ8ZpExKDSphRlbs8MU-63lXcDSUfW4fMtNq64Yjenwuoc-eVO-iZk&vprv=1&svpuc=1&mime=video/mp4&ns=ZmUPBmzBm4PLaUjtIwb1ETMa&rqh=1&gir=yes&clen=253405594&ratebypass=yes&dur=4351.651&lmt=1796672288349915&mt=1796757440&fvip=4&epbp=1&fexp=51565116,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=5538234&n=HkO3MnnHn-vo0Q&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRQIhAMtdpD1E3WXS63tYbgc_H0QCiznNlm3IXgCnM9tnn66-AiAzAb1TqA_QgBQMESj_-CoG9yW755L8pEE5RzFfzgD16w==&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps&lsig=APaTxxMwRAIgaqeB5OwyVvIipVU4ob6Z9CkdabObVbt9AuGJWyPVOpwCICzuQVkyHEl6pVs0CsKWEHG2NdJdCTu0W5qtVJdruYc0&pot=MpgEYyu4Ap3VCypjaQ6sFjbTHCpTYfX4cNkLRXT3v84mLNir7uDTTEGUQDsXgveFO5FMnn4y92rbpdavPV8KLIHR1F20K_UlnMAkAFzH4NYA-WzX5bz61-FREw7rjcqNOBZJ3c25XGY2CnFBL4Lk6QCuI-pyl-9jfOyRpTnn7Gxz7T7TyBnTx-fKc70VZ_KPF9-xP2WqW9kNxeoT5y6n63xRjrygVGBKuLbdRFYzzdyUDJMxzeIpR-fQlkOeRmyVPZsbXLGXhXQojrIj9n9M232xp2rVe3BxuXaOYz9TipFEunfAhxpUH9dtS5gDJYZGLM9FyD8zG9ReD8Z7QY5Bta-4Au14h9LOQqYsp8VcpYbSgAYMHrgBFFlTMcFP6CQSAh65rOtWVtnGvNXVRSGwRCYhOHiPaQHCCjc4LvmbjUDuauApqiQJR03KKu3aVm4GUApTVjY20Mws5xotRUPSePQlG4muFwS8vU1skydR0F7hrHVHzcTtKNcZm45zfY3UHzaSPT4TAmmHLjw2qAjw42ipsi8pv13Lgy4AW_I14qslAWFnb3DLm8F3WDTsxWu7COp0yVh2yaq3ZMWlz0T6F2ru2R5BFmIivsAQGMki2f6YZ9yb1ufV_6O_nryz1WI5C5mumwybesHx1FmwMVaCG4lnZfBq5vzrk0U_oLQ1tssxEHw1FXjc67SJzPgADrFdZTDc90J9twTdIPQ=
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-72-bolum-izle" tvg-name="Kalbim Sana Emanet 72. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 72. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/8244c16e85e72921c2d91fbc5583280282b85064d76c3c8fa7129594de944814/6b17ca1e/HFhweOk7XR0gGx__lDgdZEqe2jObve4rg2Y--fTqmeD0mh5TTQe3ARA8YmEopBninVkVLLRrHf6D2sGFjiWlhw%3D%3D?uid=0&filename=KSE%2072.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=275619153&hid=ad7881b6427551c109b1374c277af409&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=bc5ab8c24df7071eb03beab44c8bffaf
+https://downloader.disk.yandex.ru/disk/6b593b47d287c4f428c43ff1a70c4ef6b97176a50eb0c1492ef633aa9a49d0c9/6b189738/HFhweOk7XR0gGx__lDgdZEqe2jObve4rg2Y--fTqmeD0mh5TTQe3ARA8YmEopBninVkVLLRrHf6D2sGFjiWlhw%3D%3D?uid=0&filename=KSE%2072.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=275619153&hid=ad7881b6427551c109b1374c277af409&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=bc5ab8c24df7071eb03beab44c8bffaf
 
 #EXTINF:-1 tvg-id="masterchef-2026-170-bolum-izle-6-aralik" tvg-name="MasterChef Türkiye 2026 170. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 170. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/214276b634795fa569368d2d24379e63c060e22617ed8f9150b6644d543bcac6/6b17ef8d/HFhweOk7XR0gGx__lDgdZI-4Tz2GBBoIuP2JTk4rzwQPVwZeLgs3wWifKSfYs3BwujukepKb2_Fbu5nLxTDd1w%3D%3D?uid=0&filename=MAS%202026%20170%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3672830078&hid=1a22214fe946412a4485fe1be8095f20&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fdd94fa366ec05b1e3f720b20094fced
+https://downloader.disk.yandex.ru/disk/fa09e73defa6caa1b2a32ff7675c3c6ae8a84c3073c6fde18273b27d9b431581/6b188f1a/HFhweOk7XR0gGx__lDgdZI-4Tz2GBBoIuP2JTk4rzwQPVwZeLgs3wWifKSfYs3BwujukepKb2_Fbu5nLxTDd1w%3D%3D?uid=0&filename=MAS%202026%20170%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3672830078&hid=1a22214fe946412a4485fe1be8095f20&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fdd94fa366ec05b1e3f720b20094fced
 
 #EXTINF:-1 tvg-id="omur-usta-11-bolum-izle" tvg-name="Ömür Usta 11. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/omur-usta.jpg" group-title="Yeni Bölümler | Ömür Usta", Ömür Usta 11. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -59,13 +63,13 @@ https://video.twimg.com/amplify_video/2129681287032066048/pl/FWzPnF_i_pNPfftm.m3
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://video.twimg.com/amplify_video/2129680406500847616/pl/jErqQwOH4y3ScivJ.m3u8?tag=29
 
-#EXTINF:-1 tvg-id="teskilat-196-bolum-izle-full" tvg-name="Teşkilat 196. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/teskilat.jpg" group-title="Yeni Bölümler | Teşkilat", Teşkilat 196. Bölüm
+#EXTINF:-1 tvg-id="teskilat-196-bolum-full-izle" tvg-name="Teşkilat 196. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/teskilat.jpg" group-title="Yeni Bölümler | Teşkilat", Teşkilat 196. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=JK7rbCrlXAA
 
 #EXTINF:-1 tvg-id="masterchef-2026-169-bolum-izle-5-aralik" tvg-name="MasterChef Türkiye 2026 169. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 169. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/61ad3ddd3c7b81e073ab910e4bb5cdfc41945631e182453e587c1754a2364f2d/6b17f98b/HFhweOk7XR0gGx__lDgdZMWZSGzHVzdFdkKqj3UGoLkxYlA84RRcNi2zm0CVKq5vkxOJOuFqZA_e1Kx0CZcYuA%3D%3D?uid=0&filename=MAS%202026%20169%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3419900098&hid=70ceef9764f4748184c7619c61c4b497&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=2a1529c242ad1094f90e93b06718c500
+https://downloader.disk.yandex.ru/disk/807e4a9af101292a6eb2822250a0085b6946c65eb421148c5ed245f61d3004e9/6b189484/HFhweOk7XR0gGx__lDgdZMWZSGzHVzdFdkKqj3UGoLkxYlA84RRcNi2zm0CVKq5vkxOJOuFqZA_e1Kx0CZcYuA%3D%3D?uid=0&filename=MAS%202026%20169%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3419900098&hid=70ceef9764f4748184c7619c61c4b497&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=2a1529c242ad1094f90e93b06718c500
 
 #EXTINF:-1 tvg-id="gonul-dagi-234-bolum-izle" tvg-name="Gönül Dağı 234. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/gonul-dagi.jpg" group-title="Yeni Bölümler | Gönül Dağı", Gönül Dağı 234. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -77,13 +81,13 @@ https://video.twimg.com/amplify_video/2129319208726970368/pl/h0DzdmPwmYRl9iqK.m3
 
 #EXTINF:-1 tvg-id="guller-ve-gunahlar-44-bolum-izle" tvg-name="Güller ve Günahlar 44. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/guller-ve-gunahlar.jpg" group-title="Yeni Bölümler | Güller ve Günahlar", Güller ve Günahlar 44. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://www.youtube.com/watch?v=aUMnZjiNXu4
+https://video.twimg.com/amplify_video/2129319240133935104/pl/EPeJm3VJmaTyZR_s.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="masterchef-2026-168-bolum-izle-4-aralik" tvg-name="MasterChef Türkiye 2026 168. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 168. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/08530dc1e0f4442cb4eda0aa998af287f1a6ed5984945acc33f0497e6da1246e/6b17eca6/HFhweOk7XR0gGx__lDgdZLbyAmMvlIF5drDFAKjAsUDTob-esKD0RnEMvbCy3M8uA_k_kBtMTeGZkyHJ7abpQw%3D%3D?uid=0&filename=MAS%202026%20168%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=2714773273&hid=ba11299c51df2fcbdae342d5d9415103&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=c63de465e709018d1015d527addc45ea
+https://downloader.disk.yandex.ru/disk/acfce11c53d3c73014b93615ee08bd3f669ae8b09470e1b08384b4069e57a1a3/6b1896b1/HFhweOk7XR0gGx__lDgdZLbyAmMvlIF5drDFAKjAsUDTob-esKD0RnEMvbCy3M8uA_k_kBtMTeGZkyHJ7abpQw%3D%3D?uid=0&filename=MAS%202026%20168%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=2714773273&hid=ba11299c51df2fcbdae342d5d9415103&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=c63de465e709018d1015d527addc45ea
 
-#EXTINF:-1 tvg-id="tasacak-bu-deniz-41-bolum-izle-full" tvg-name="Taşacak Bu Deniz 41. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/tasacak-bu-deniz.jpg" group-title="Yeni Bölümler | Taşacak Bu Deniz", Taşacak Bu Deniz 41. Bölüm
+#EXTINF:-1 tvg-id="tasacak-bu-deniz-41-bolum-full-izle" tvg-name="Taşacak Bu Deniz 41. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/tasacak-bu-deniz.jpg" group-title="Yeni Bölümler | Taşacak Bu Deniz", Taşacak Bu Deniz 41. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=BWrnfktR5hM
 
@@ -93,11 +97,11 @@ https://video.twimg.com/amplify_video/2128954789778120704/pl/hLlkoRgGEfout495.m3
 
 #EXTINF:-1 tvg-id="masterchef-2026-167-bolum-izle-3-aralik" tvg-name="MasterChef Türkiye 2026 167. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 167. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/af443d6c04d79717dc8f34e69f20277b57ec410ffe937982e51e3fb1423d62bd/6b17f69a/HFhweOk7XR0gGx__lDgdZAvBxWjh3oLxBWCEYk3gh6J59IS8rt81DAzAqNgcSO9m1B5sM-g0r9pxbpv1OGQ32g%3D%3D?uid=0&filename=MAS%202026%20167%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3378541420&hid=8bb9889e68564abaa9ec7863e5dc68bc&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=36c25a5ec3de5fab63ffeacdb4cf7c4d
+https://downloader.disk.yandex.ru/disk/fe3b7f55663d93bac507650610a00dbeaa09a063502b534dec59d09fc173f539/6b18a480/HFhweOk7XR0gGx__lDgdZAvBxWjh3oLxBWCEYk3gh6J59IS8rt81DAzAqNgcSO9m1B5sM-g0r9pxbpv1OGQ32g%3D%3D?uid=0&filename=MAS%202026%20167%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3378541420&hid=8bb9889e68564abaa9ec7863e5dc68bc&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=36c25a5ec3de5fab63ffeacdb4cf7c4d
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-71-bolum-izle" tvg-name="Kalbim Sana Emanet 71. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 71. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/e1936cf7cedc7581a760cf16aa8e273bcf18971e3a3ff92991be5426684adea2/6b17fb98/HFhweOk7XR0gGx__lDgdZOGPIdUhq2tMCmak1pDfQHs4MoEkg41Ivo-EJD3-L5ab59EVQFyExyR0OMyGiWYVYw%3D%3D?uid=0&filename=KSE%2071.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=235083270&hid=dc8276f38e9982b9295494ba7061052d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=52b8a4cad4e9c9777df0c32f31575e30
+https://downloader.disk.yandex.ru/disk/d673c7cd2ff8e7007179606d28f1dde80fc56e1ebfb018dbd30755995017dd95/6b18a933/HFhweOk7XR0gGx__lDgdZOGPIdUhq2tMCmak1pDfQHs4MoEkg41Ivo-EJD3-L5ab59EVQFyExyR0OMyGiWYVYw%3D%3D?uid=0&filename=KSE%2071.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=235083270&hid=dc8276f38e9982b9295494ba7061052d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=52b8a4cad4e9c9777df0c32f31575e30
 
 #EXTINF:-1 tvg-id="gunesin-dogdugu-yer-11-bolum-izle" tvg-name="Güneşin Doğduğu Yer 11. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/gunesin-dogdugu-yer.jpg" group-title="Yeni Bölümler | Güneşin Doğduğu Yer", Güneşin Doğduğu Yer 11. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -105,7 +109,7 @@ https://www.youtube.com/watch?v=6vzoUb6dLDg
 
 #EXTINF:-1 tvg-id="haysiyet-12-bolum-izle" tvg-name="Haysiyet 12. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/haysiyet.jpg" group-title="Yeni Bölümler | Haysiyet", Haysiyet 12. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://www.youtube.com/watch?v=TnwbRB9P0c4
+https://video.twimg.com/amplify_video/2128595682743250944/pl/MYlM9oQgGnD27Yd5.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="muhtemel-ask-24-bolum-izle-full" tvg-name="Muhtemel Aşk 24. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/muhtemel-ask.jpg" group-title="Yeni Bölümler | Muhtemel Aşk", Muhtemel Aşk 24. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -117,11 +121,11 @@ https://video.twimg.com/amplify_video/2128593008710885376/pl/RL_6Bm8Mw6XtCecB.m3
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-70-bolum-izle" tvg-name="Kalbim Sana Emanet 70. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 70. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/a9c5519128f324ba1e763f1e5c5deff14c94efce6ccd9de9d4f2c84cc84aeaa2/6b180177/HFhweOk7XR0gGx__lDgdZM1CBQWLGa6GCNxfU8ipFuINuSqqHWB710VMCCsh8q8Ira5z7kXY0uzMW-H-i_rkug%3D%3D?uid=0&filename=KSE%2070.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=289646893&hid=0eba123969983ced1efa4a08c339d1a6&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=8d68ebe89c71511df43cd175edf4337a
+https://downloader.disk.yandex.ru/disk/e5c49515161a68f171eef7cc0e5044c0b5303ed09b0a086605f7d3662ddac2d1/6b18a93a/HFhweOk7XR0gGx__lDgdZM1CBQWLGa6GCNxfU8ipFuINuSqqHWB710VMCCsh8q8Ira5z7kXY0uzMW-H-i_rkug%3D%3D?uid=0&filename=KSE%2070.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=289646893&hid=0eba123969983ced1efa4a08c339d1a6&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=8d68ebe89c71511df43cd175edf4337a
 
 #EXTINF:-1 tvg-id="masterchef-2026-166-bolum-izle-2-aralik" tvg-name="MasterChef Türkiye 2026 166. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 166. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/90311db9e158dc520f1c81b8535c7f80411aba852bcb568c8ef2bbd33e76e702/6b17ec9d/HFhweOk7XR0gGx__lDgdZMQixW7F-_UPC9F9JC5iRSR20s973rjGjWAn9RiHBWPh3LcF_BlyiAVIahjlipDayg%3D%3D?uid=0&filename=MAS%202026%20166%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3495683055&hid=ff9ac9c5a5d7210e0666cce0f6d760d7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=bae478722938fa3db053ddfd3dbefda7
+https://downloader.disk.yandex.ru/disk/b44b21ef3382767cc04238afaa26fc5fa283d01a7743533464c686c759212ce6/6b189366/HFhweOk7XR0gGx__lDgdZMQixW7F-_UPC9F9JC5iRSR20s973rjGjWAn9RiHBWPh3LcF_BlyiAVIahjlipDayg%3D%3D?uid=0&filename=MAS%202026%20166%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3495683055&hid=ff9ac9c5a5d7210e0666cce0f6d760d7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=bae478722938fa3db053ddfd3dbefda7
 
 #EXTINF:-1 tvg-id="sevdan-bir-ates-13-bolum-izle-full" tvg-name="Sevdan Bir Ateş 13. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/sevdan-bir-ates.jpg" group-title="Yeni Bölümler | Sevdan Bir Ateş", Sevdan Bir Ateş 13. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -129,15 +133,15 @@ https://video.twimg.com/amplify_video/2128230656857509890/pl/DvV0XqIuZiT0ZgGd.m3
 
 #EXTINF:-1 tvg-id="yeralti-25-bolum-izle-full" tvg-name="Yeraltı 25. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/yeralti.jpg" group-title="Yeni Bölümler | Yeraltı", Yeraltı 25. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://www.youtube.com/watch?v=OTzsrcSkbwk
+https://video.twimg.com/amplify_video/2128227075358150656/pl/uUtuukv3-qrVHwtX.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="masterchef-2026-165-bolum-izle-1-aralik" tvg-name="MasterChef Türkiye 2026 165. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 165. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/e7935b0d9faea9b31a6d439edf3b9a6c3dcf575bdcd450de67f371893148e6bc/6b18017c/HFhweOk7XR0gGx__lDgdZIesVCxdaGO6-DxDTuKs6PLidvdoEt4rMGBIYuLS5VCeK1SNlEaK41wM02Y3zL3COw%3D%3D?uid=0&filename=MAS%202026%20165%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3313833950&hid=dd7b3c94a10778704f21962d8acdbe24&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b875039e8ef3bb951d71873f56abd619
+https://downloader.disk.yandex.ru/disk/e082cc351617f870606023723c340fd38c96309cadf5c6c33fdd621a30c18304/6b18a74c/HFhweOk7XR0gGx__lDgdZIesVCxdaGO6-DxDTuKs6PLidvdoEt4rMGBIYuLS5VCeK1SNlEaK41wM02Y3zL3COw%3D%3D?uid=0&filename=MAS%202026%20165%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3313833950&hid=dd7b3c94a10778704f21962d8acdbe24&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b875039e8ef3bb951d71873f56abd619
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-69-bolum-izle" tvg-name="Kalbim Sana Emanet 69. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 69. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/372452e919f47440a397306c988de8e4e8d66c274c1cdbfb3a54199899751f8c/6b18017e/HFhweOk7XR0gGx__lDgdZPG-3enVLHQsYywKwH7GYkeuStUnXyQh0pefpmfP961cd9pkSd1siWAmbali66HKPQ%3D%3D?uid=0&filename=KSE%2069.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=388293345&hid=f4e977525356775ea6edff28cd49ad0d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=3940bc0d94c2715c1bbe2e0d92899873
+https://downloader.disk.yandex.ru/disk/ae35bb4d5018b8810ead230d88a00d2eea52392b016d80fd6df308603fc58c02/6b18a1e8/HFhweOk7XR0gGx__lDgdZPG-3enVLHQsYywKwH7GYkeuStUnXyQh0pefpmfP961cd9pkSd1siWAmbali66HKPQ%3D%3D?uid=0&filename=KSE%2069.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=388293345&hid=f4e977525356775ea6edff28cd49ad0d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=3940bc0d94c2715c1bbe2e0d92899873
 
 #EXTINF:-1 tvg-id="tuzlu-kahve-13-bolum-izle" tvg-name="Tuzlu Kahve 13. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/tuzlu-kahve.jpg" group-title="Yeni Bölümler | Tuzlu Kahve", Tuzlu Kahve 13. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -147,21 +151,21 @@ https://video.twimg.com/amplify_video/2127868939522756608/pl/ghqAWOo22eASQwvt.m3
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://video.twimg.com/amplify_video/2127868171277176832/pl/yxqXanRQRLhsUxrt.m3u8?tag=29
 
-#EXTINF:-1 tvg-id="mehmed-fetihler-sultani-93-bolum-izle-1" tvg-name="Mehmed: Fetihler Sultanı 93. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/mehmed-fetihler-sultani.jpg" group-title="Yeni Bölümler | Mehmed: Fetihler Sultanı", Mehmed: Fetihler Sultanı 93. Bölüm
+#EXTINF:-1 tvg-id="mehmed-fetihler-sultani-93-bolum-izle-2" tvg-name="Mehmed: Fetihler Sultanı 93. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/mehmed-fetihler-sultani.jpg" group-title="Yeni Bölümler | Mehmed: Fetihler Sultanı", Mehmed: Fetihler Sultanı 93. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=Mj7iKnHjadk
 
 #EXTINF:-1 tvg-id="susuz-yaz-1-bolum-izle-2" tvg-name="Susuz Yaz 1. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/susuz-yaz.jpg" group-title="Yeni Bölümler | Susuz Yaz", Susuz Yaz 1. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://video.twimg.com/amplify_video/2127844577855856640/pl/74dfPUAXoTiPSydb.m3u8?tag=29
+https://www.youtube.com/watch?v=Q9XFToIvQww
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-68-bolum-izle" tvg-name="Kalbim Sana Emanet 68. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 68. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/33988767815922c8dcaa6222422c0d21185ee636a31775724f2a1b1e38c054a2/6b180184/HFhweOk7XR0gGx__lDgdZNP7tyXjt623vmSNVMT4vI1gziKsXWS74smR9jLPsoCVBiUufhUJjwLzMI-udA12eQ%3D%3D?uid=0&filename=KSE%2068.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=358961469&hid=88fbdb6d15e89466ef600082a5ae6ca5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=90d55acb1d02c36009d6d0ef5ca3e356
+https://downloader.disk.yandex.ru/disk/a34c817c9cf43e9e5e2a1c632456a2aeddc7bf975c8a34c1b2208968a4c36dae/6b18af07/HFhweOk7XR0gGx__lDgdZNP7tyXjt623vmSNVMT4vI1gziKsXWS74smR9jLPsoCVBiUufhUJjwLzMI-udA12eQ%3D%3D?uid=0&filename=KSE%2068.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=358961469&hid=88fbdb6d15e89466ef600082a5ae6ca5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=90d55acb1d02c36009d6d0ef5ca3e356
 
 #EXTINF:-1 tvg-id="masterchef-2026-164-bolum-izle-30-kasim" tvg-name="MasterChef Türkiye 2026 164. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 164. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/4ee6f507fd79ae23696ea2d4d0b72f7d640e9c0950b3f7324f14ce497563e359/6b17f979/HFhweOk7XR0gGx__lDgdZG03Lt6J2tbivZffT4XxWRgUKA5eEcz9dE5PxleY9wJL3OnqROy7I7DWRd3nvgajkA%3D%3D?uid=0&filename=MAS%202026%20164%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3396119730&hid=2ef0ab17baf3b23badc0044866e0eba8&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=5d53491ed33f29284ec533bb6c0fc7f3
+https://downloader.disk.yandex.ru/disk/11d0922bb5bba0d99128be1c6af99a5a02157dd700ec68385802ef7dca0c575b/6b18a412/HFhweOk7XR0gGx__lDgdZG03Lt6J2tbivZffT4XxWRgUKA5eEcz9dE5PxleY9wJL3OnqROy7I7DWRd3nvgajkA%3D%3D?uid=0&filename=MAS%202026%20164%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3396119730&hid=2ef0ab17baf3b23badc0044866e0eba8&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=5d53491ed33f29284ec533bb6c0fc7f3
 
 #EXTINF:-1 tvg-id="alti-ustu-istanbul-23-bolum-izle" tvg-name="Altı Üstü İstanbul 23. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/alti-ustu-istanbul.jpg" group-title="Yeni Bölümler | Altı Üstü İstanbul", Altı Üstü İstanbul 23. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -171,17 +175,17 @@ https://www.youtube.com/watch?v=MbFWjH897Ds
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=FexUS6mWCTU
 
-#EXTINF:-1 tvg-id="uzak-sehir-75-bolum-izle-6" tvg-name="Uzak Şehir hd 75. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir hd", Uzak Şehir hd 75. Bölüm
+#EXTINF:-1 tvg-id="uzak-sehir-75-bolum-izle-7" tvg-name="Uzak Şehir 75. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir", Uzak Şehir 75. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=rAoxwYJVuGs
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-67-bolum-izle" tvg-name="Kalbim Sana Emanet 67. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 67. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/9e8e6408edceb16f608529d2fbc1b3a41c6436256d8669dd977b28f4e7b327b7/6b17fff5/HFhweOk7XR0gGx__lDgdZEYQZ_yyd4YZ07ZK_gj3kbkVxhow8UBZmd1279aH9lYEu5chHJ2L7UcIucphUaDehA%3D%3D?uid=0&filename=KSE%2067.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=350521341&hid=f2ce085826471d7944c018ff49c61e3d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ddea33c4a50def09232209c229b3110c
+https://downloader.disk.yandex.ru/disk/7e0c0bf237b90317ea2ef1ea81b165f2dd77071a08ac7991063efd28f20a5a38/6b18aa69/HFhweOk7XR0gGx__lDgdZEYQZ_yyd4YZ07ZK_gj3kbkVxhow8UBZmd1279aH9lYEu5chHJ2L7UcIucphUaDehA%3D%3D?uid=0&filename=KSE%2067.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=350521341&hid=f2ce085826471d7944c018ff49c61e3d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ddea33c4a50def09232209c229b3110c
 
 #EXTINF:-1 tvg-id="masterchef-2026-163-bolum-izle-29-kasim" tvg-name="MasterChef Türkiye 2026 163. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 163. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/255c71c4d55cd4086fa3f037fcefbbffc5aa30dd24c615f479869f86fb9538b3/6b18018b/HFhweOk7XR0gGx__lDgdZBZfgz1AUzTLAp8pDNLw9hZs2KYFy1I-tagqP0v6mkVhdh_MgycmhrO_8_UVBRx_4g%3D%3D?uid=0&filename=MAS%202026%20163%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3464553251&hid=066c0045cf9eaf479e3a54ae1492edb1&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=9cb3b38eaee8fd44e5440c04c7cc8dea
+https://downloader.disk.yandex.ru/disk/dc5f59ae405722b0b36e08d901cd3ee3cdc783433304d8715ab52e239b510658/6b18a047/HFhweOk7XR0gGx__lDgdZBZfgz1AUzTLAp8pDNLw9hZs2KYFy1I-tagqP0v6mkVhdh_MgycmhrO_8_UVBRx_4g%3D%3D?uid=0&filename=MAS%202026%20163%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3464553251&hid=066c0045cf9eaf479e3a54ae1492edb1&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=9cb3b38eaee8fd44e5440c04c7cc8dea
 
 #EXTINF:-1 tvg-id="daha-17-27-bolum-izle-3" tvg-name="Daha 17 27. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/daha-17.jpg" group-title="Yeni Bölümler | Daha 17", Daha 17 27. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -197,11 +201,11 @@ https://www.youtube.com/watch?v=A3MBwhhNbwU
 
 #EXTINF:-1 tvg-id="masterchef-2026-162-bolum-izle-28-kasim" tvg-name="MasterChef Türkiye 2026 162. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 162. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/513a35a93b2b9bc3795823cc0aee4c936fc2fbfe281f660fa9ddeb4f2377ce4e/6b17f6ad/HFhweOk7XR0gGx__lDgdZMGVL3zDrNlFsYcqkJcGjGX1FBxjhEwUu2p4MqvUA9mGKLBZj3eeZALQaDctIrEHUg%3D%3D?uid=0&filename=MAS%202026%20162%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3752711615&hid=aa5266f4e15e6dc7cf57a4d8a89629b5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=3b9c324f027a5a27f4e9a173cd2bcd4b
+https://downloader.disk.yandex.ru/disk/829a277dd6b9cae37c27bb80aaab7091f9ab63317c193b2823004e843ce126eb/6b18a7c8/HFhweOk7XR0gGx__lDgdZMGVL3zDrNlFsYcqkJcGjGX1FBxjhEwUu2p4MqvUA9mGKLBZj3eeZALQaDctIrEHUg%3D%3D?uid=0&filename=MAS%202026%20162%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3752711615&hid=aa5266f4e15e6dc7cf57a4d8a89629b5&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=3b9c324f027a5a27f4e9a173cd2bcd4b
 
 #EXTINF:-1 tvg-id="baskalarinin-hayati-9-bolum-izle" tvg-name="Başkalarının Hayatı 9. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/baskalarinin-hayati.jpg" group-title="Yeni Bölümler | Başkalarının Hayatı", Başkalarının Hayatı 9. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://puhu-p3.mncdn.com/smil:baskalarininhayati_bolum9_puhu_dd_smil.smil/playlist.m3u8?st=i4TdIshB68_2GCW25Nra0w&e=1796807378&r=2
+https://puhu-p3.mncdn.com/smil:baskalarininhayati_bolum9_puhu_dd_smil.smil/playlist.m3u8?st=WekrJ5QTKovXmX64EhPdYw&e=1796851406&r=2
 
 #EXTINF:-1 tvg-id="guller-ve-gunahlar-43-bolum-izle" tvg-name="Güller ve Günahlar 43. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/guller-ve-gunahlar.jpg" group-title="Yeni Bölümler | Güller ve Günahlar", Güller ve Günahlar 43. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -213,7 +217,7 @@ https://www.youtube.com/watch?v=2Ll72KP0rBE
 
 #EXTINF:-1 tvg-id="masterchef-2026-161-bolum-izle-27-kasim" tvg-name="MasterChef Türkiye 2026 161. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 161. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/9b540079a4b4901c1c584d12df0467a0d93bf6c25c81fa9b4b9e6971c3edee64/6b17fe9a/HFhweOk7XR0gGx__lDgdZKK6peWtGEHS8Ot4WO9IEhmfIS4AhpVkqOVoO7zTMFdt8qIaahMhMbyaJEob1awdrw%3D%3D?uid=0&filename=MAS%202026%20161%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3441850237&hid=58eadcd7952f32f357597c16cc317e79&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0a889e9a1790a89cec454c6806baf622
+https://downloader.disk.yandex.ru/disk/537f8ba48327e6d09e306d4784f6ccbeeaee90b280f3930c7322533c7f8068a1/6b187d2e/HFhweOk7XR0gGx__lDgdZKK6peWtGEHS8Ot4WO9IEhmfIS4AhpVkqOVoO7zTMFdt8qIaahMhMbyaJEob1awdrw%3D%3D?uid=0&filename=MAS%202026%20161%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3441850237&hid=58eadcd7952f32f357597c16cc317e79&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=0a889e9a1790a89cec454c6806baf622
 
 #EXTINF:-1 tvg-id="tasacak-bu-deniz-40-bolum-izle-1" tvg-name="Taşacak Bu Deniz 40. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/tasacak-bu-deniz.jpg" group-title="Yeni Bölümler | Taşacak Bu Deniz", Taşacak Bu Deniz 40. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -225,11 +229,11 @@ https://vmcdn.ciner.com.tr/ht/2026/11/27/0C5FEEEBE6E744B99F3AE62701714C6F_1280x7
 
 #EXTINF:-1 tvg-id="masterchef-2026-160-bolum-izle-26-kasim" tvg-name="MasterChef Türkiye 2026 160. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 160. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/837b8da4dfe7d45863a7db37c73b7c8e03613f990064534821b2d0327e762c94/6b17f7ff/HFhweOk7XR0gGx__lDgdZPPk_en8o8NyjvR36NiITzvY6YdCHyVsjXAcuuWXEtvbcby4TyNCN5DSW10r_l64kA%3D%3D?uid=0&filename=MAS%202026%20160%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3452855651&hid=926c63bc45c79e142e2b274dfd09ead2&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=2b3680ba6f3b42a518bdf80fb1d32790
+https://downloader.disk.yandex.ru/disk/26acf346d88bed9a73f66a2cca75a67513147c9e767ce5d9499944ec56598707/6b18adb7/HFhweOk7XR0gGx__lDgdZPPk_en8o8NyjvR36NiITzvY6YdCHyVsjXAcuuWXEtvbcby4TyNCN5DSW10r_l64kA%3D%3D?uid=0&filename=MAS%202026%20160%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3452855651&hid=926c63bc45c79e142e2b274dfd09ead2&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=2b3680ba6f3b42a518bdf80fb1d32790
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-66-bolum-izle" tvg-name="Kalbim Sana Emanet 66. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 66. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/90124d1c6c698570efee3f162434d49fbcc76a0077de441bb640952708178899/6b18019a/HFhweOk7XR0gGx__lDgdZBLw3fDT7Pr2BaO28sHoC6a6MUuBXV2gw4rQAF00_3u8HMV66QF9BIvMC6qor6iWrw%3D%3D?uid=0&filename=KSE%2066.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=376664240&hid=e5ae3f4f6f8c426bad1b113623f610ca&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fefd8f2d68167764f021b1f4163fb67a
+https://downloader.disk.yandex.ru/disk/3988cd74a15bb52be9fe07e550050a9e41602c8b0858be77ee9dd1eeeeab7336/6b18aa70/HFhweOk7XR0gGx__lDgdZBLw3fDT7Pr2BaO28sHoC6a6MUuBXV2gw4rQAF00_3u8HMV66QF9BIvMC6qor6iWrw%3D%3D?uid=0&filename=KSE%2066.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=376664240&hid=e5ae3f4f6f8c426bad1b113623f610ca&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fefd8f2d68167764f021b1f4163fb67a
 
 #EXTINF:-1 tvg-id="gunesin-dogdugu-yer-10-bolum-izle" tvg-name="Güneşin Doğduğu Yer 10. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/gunesin-dogdugu-yer.jpg" group-title="Yeni Bölümler | Güneşin Doğduğu Yer", Güneşin Doğduğu Yer 10. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -241,15 +245,15 @@ https://www.youtube.com/watch?v=UkY3bbsMScg
 
 #EXTINF:-1 tvg-id="sevdigim-sensin-26-bolum-izle" tvg-name="Sevdiğim Sensin 26. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/sevdigim-sensin.jpg" group-title="Yeni Bölümler | Sevdiğim Sensin", Sevdiğim Sensin 26. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://puhu-p3.mncdn.com/smil:sevdigim_sensin_ks199825_s2b26_dd_smil.smil/playlist.m3u8?st=bx6diwZLvDPbGas-5_UDAA&e=1796807077&r=2
+https://puhu-p3.mncdn.com/smil:sevdigim_sensin_ks199825_s2b26_dd_smil.smil/playlist.m3u8?st=ztAQlcwE0GdR7AE2tvLDSQ&e=1796851479&r=2
 
 #EXTINF:-1 tvg-id="masterchef-2026-159-bolum-izle-25-kasim" tvg-name="MasterChef Türkiye 2026 159. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 159. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/a785a3183755e788c06b82b3efdf55a186ec5ebcf3902a23900c3dda398ec975/6b17d12f/HFhweOk7XR0gGx__lDgdZEFHMFGOsfavs2u8dx-1stwZspY36ZqYnGSEEpvTg-FesSbnfGKf2LVcVsonKHJ0ag%3D%3D?uid=0&filename=MAS%202026%20159%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=2764479758&hid=2d113f8b9d3999f79863c137924bcc96&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=d10943bee01f9fe9af5f38f4090a50f0
+https://downloader.disk.yandex.ru/disk/4f25d5777b30dfe4a468a64bb23073d3b0166f36c39152cee452160d98a6b105/6b188258/HFhweOk7XR0gGx__lDgdZEFHMFGOsfavs2u8dx-1stwZspY36ZqYnGSEEpvTg-FesSbnfGKf2LVcVsonKHJ0ag%3D%3D?uid=0&filename=MAS%202026%20159%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=2764479758&hid=2d113f8b9d3999f79863c137924bcc96&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=d10943bee01f9fe9af5f38f4090a50f0
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-65-bolum-izle" tvg-name="Kalbim Sana Emanet 65. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 65. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/6b086402bd0e05bbfa5dfcdddc4cce0fd89c84071251e6cd9297fc66f852d106/6b1801a0/HFhweOk7XR0gGx__lDgdZFz-g9Xo-jeqVLakOfuwHJ4-wqDLPHTIZBO5eDSOfsDzDHX0F8CeT5t9V7q0-tbCfQ%3D%3D?uid=0&filename=KSE%2065.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=345458422&hid=8d3070e3a1f11d7fd70a48386e4faabe&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ce080d72eb7957aff8eea0a1f64d3582
+https://downloader.disk.yandex.ru/disk/b4f03cde7239c5a57cd582f5f90eb6bd9f6d7c181357a80ab5764dce03f6ac5b/6b18af2a/HFhweOk7XR0gGx__lDgdZFz-g9Xo-jeqVLakOfuwHJ4-wqDLPHTIZBO5eDSOfsDzDHX0F8CeT5t9V7q0-tbCfQ%3D%3D?uid=0&filename=KSE%2065.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=345458422&hid=8d3070e3a1f11d7fd70a48386e4faabe&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ce080d72eb7957aff8eea0a1f64d3582
 
 #EXTINF:-1 tvg-id="sevdan-bir-ates-12-bolum-izle-full" tvg-name="Sevdan Bir Ateş 12. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/sevdan-bir-ates.jpg" group-title="Yeni Bölümler | Sevdan Bir Ateş", Sevdan Bir Ateş 12. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -257,15 +261,15 @@ https://vmcdn.ciner.com.tr/ht/2026/11/25/D7294A87CB48033107B076C4F89D194A_1280x7
 
 #EXTINF:-1 tvg-id="yeralti-24-bolum-izle-full" tvg-name="Yeraltı 24. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/yeralti.jpg" group-title="Yeni Bölümler | Yeraltı", Yeraltı 24. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://www.youtube.com/watch?v=WQ-sA2NJD9w
+https://video.twimg.com/amplify_video/2125692284100308992/pl/1JeLdd7bdEYw99aH.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="masterchef-2026-158-bolum-izle-24-kasim" tvg-name="MasterChef Türkiye 2026 158. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 158. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/59d769790236516bb026b85762189db7d094f8f24ff83cfc1185662a0ce79e32/6b1801a5/HFhweOk7XR0gGx__lDgdZP6iqZK0Mlp2pGdOTemXVHXcOp6x-PQ3Z2E2ZIIdz3NMmmhqEWmoGyA5lbWi32QZ5A%3D%3D?uid=0&filename=MAS%202026%20158%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3146305783&hid=a30f0bd430d7abf7b87241097b37c5b3&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b4f1c8e9799543726b7c59ca31c5d071
+https://downloader.disk.yandex.ru/disk/8c49f4b6422c3de8ec43e440573cf76b4f81222688c90a701456189ef34e66cd/6b188256/HFhweOk7XR0gGx__lDgdZP6iqZK0Mlp2pGdOTemXVHXcOp6x-PQ3Z2E2ZIIdz3NMmmhqEWmoGyA5lbWi32QZ5A%3D%3D?uid=0&filename=MAS%202026%20158%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3146305783&hid=a30f0bd430d7abf7b87241097b37c5b3&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b4f1c8e9799543726b7c59ca31c5d071
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-64-bolum-izle" tvg-name="Kalbim Sana Emanet 64. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 64. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://redirector.googlevideo.com/videoplayback?expire=1796742599&ei=Z8kXa6ioBfqkhc4PzNPo0AY&ip=2a02:3032:8d:d5be:141c:d1ff:fed3:1231&id=o-AEAByUKFtyO-QXqIht5sR9D_cdLuvMBt_T00-p7Y9zc-&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=116&met=1796720999,&mh=6a&mm=31,29&mn=sn-uxax4vopj5qx-cxg6,sn-4g5edndl&ms=au,rdu&mv=m&mvi=2&pl=45&rms=au,au&pcm2=no&initcwndbps=2098625&bui=AZIlyCg9K1iNjULcQ0NZv-_3vm0WYOFRdiN9BW1TnZycvu8BbokIDxS5y7b6QnJPvat0FJ8sFAcvgd5C&spc=nfZ8Zi9t-Sr9eIB5KfrZakh8Vw0NjMe32ZpVM1S--Ujpiduw7yyQdhki7v_Ntilbp5-u&vprv=1&svpuc=1&mime=video/mp4&ns=souCtNmXE_fyZ4GXvV3fkv0a&rqh=1&gir=yes&clen=2552733&ratebypass=yes&dur=63.436&lmt=1795522173018567&mt=1796720501&fvip=1&epbp=1&fexp=51565116,52338435,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=6319224&n=0WvaZd3fxrOtBg&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRAIgOlVLOa6c_v6bJYbjTHhadHki39Yalcn57brxxMJ_bWsCIFdsTSv1nm7WJGAIHvyWk9lOIkovkgE7thOLVYMepvht&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps&lsig=APaTxxMwRgIhAIirZJ59iu0bOPZdBwfXbsJZc2m1zv6SSvfB8DQyemmNAiEA-q80xiUcGmN9o4MbzkIm_vOG31UYhnKAiuUPBlQYP6E=&pot=MpQElyC7BSYyL4aXZOy3fPRC_8EOp33r_g8e0aJ__gJC-UctQSAHA_1yVYAnZkRGi6dFWWxAzZYM8rP5Guq_RvHw81Exwr5U8taRMicJEQtKXJcgg-NgdERYPRxnQy1j2wQptoFCLqfLVZrFiOabZhYYw_l-IHp2hQVydXZdZAgAfVeMUsvxbQauYldN1HiHLWaKk98J7wxAjbk164pYj-jhFP9Rq5umM_ZFV_hT_Rj2D_i1ZaXZIBwuUEdQrRnsvZZ3LoDd_ycEQEMYVLYQ6YLPz6Fig56vN_udn6lyYBY4STAcfxjzKKdf-EJmLgeSGXzW38-dKBfYXsr1gg37SYWujGHDP7HAf3u28xFYOA3IXpE1kYLbg5B0_aqqRBA2wsyM8NkOnxobWfQqi39CZl8T4mwEb2f1-PABcek5S-1SQSwxE5-i1Y2Oh__oGfHsR0BxWhDm3Sm91PZFgQL-v3CkjYRAZX1I-hF8mG5Qn7Gpxu4l-8llSYYnfv1tSGnWnjp8YnNpcdsjCBJ6zh1N6saK5cLGOqlFjKSH-T8VlcniCLqfN6ByTLOumYMoQw6JSomzGYoeqgPIRNJ1XV_4GbuAFA4EOvKrz3_5izuf4eoVqE0gzKK-HrvUwd0W42GeoS7y-N2B0AlOeUZ0jUw4ZtyfqKNuszQe3aYP4jqXBtD6RbOVJN0F1ydwRCbJvavjQqaMX9_oeQ==
+https://redirector.googlevideo.com/videoplayback?expire=1796787024&ei=8HYYa4TuLLjL6dsP6r7NyQY&ip=2a00:20:6419:4f57:9842:90ff:fe3d:a48e&id=o-AF7bvqNoyuPPRLdfwRzD3JeoE9nRz1zTQMZZG6k3E6R5&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ==&cps=322&met=1796765424,&mh=6a&mm=31,29&mn=sn-bvvbaxivnuxq8vq54voxqx-4g5e,sn-i5h7lner&ms=au,rdu&mv=m&mvi=7&pl=43&rms=au,au&pcm2=no&initcwndbps=1973500&bui=AZIlyCjbuCyi1n2RvyDr6tham2RXlFiWREKSds5N1mNE8An3unwKu3wIGtc5nZTIaD8Po4Yuzk6N6Jfx&spc=nfZ8ZmHU84xTkpOFiOTl6in7ezlMgLADrIOp6GCKt8JeSoq66O50mwwupxLfDEWjduEP&vprv=1&svpuc=1&mime=video/mp4&ns=PXdeMJ4FYOvKcrkGvrcKBHMa&rqh=1&gir=yes&clen=2552733&ratebypass=yes&dur=63.436&lmt=1795522173018567&mt=1796764773&fvip=2&epbp=1&fexp=51565115,52390982&c=TVHTML5_SIMPLY&sefc=1&txp=6319224&n=7ym_9P57gIR7VA&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,pcm2,bui,spc,vprv,svpuc,mime,ns,rqh,gir,clen,ratebypass,dur,lmt&sig=AE0s2JYwRAIgU_n0gxK4W6kKLSoO2fdDwBnLHcaLI2sUTbBfV8t_CZYCIGyuQe_jSi-yZ3PtH_P3XupStBsQ2hszSFkZ3NpITWpg&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms,initcwndbps&lsig=APaTxxMwRQIhAIjoy1xu-y5RD42QejVqjKlpnsOgAZ6egzdXMDwWlCjmAiBr98f3C14Y_88vu5yDxNAfapARpVh0kRI99M-r8jgysQ==&pot=MpAEg1bsN0DTf6yDEg2FM9iN0swrr3ccags66WFI8JmigOyoe7mFEKDzf1RQt49FTrkJ7F1FPkR00GMosUCORddBIBZdsjzldQ6IhFofwKtM49Kf4Hcn41ikSZMNGpQFjWEJ9yy3HEMZYpsgxz35NDtC-4qE9UYIKTUCYYOe_CCvTxikG6ie_qIymAT8EaEK0T5Nct-SwaKErdt6SCWUDEpKWnDn37-uhKUtL6gaFfeS8nyXcUvkUyfETMEPej4EzezWEbTe5_8PwXzBzga5eY8bmhsiKSLp3Vf6CVSK5lZQJdj_Ic_XT1NZZws-87uxvjF46IKPDgO13h8w1hU8lt5vp-PU5EK3ZCs5b4ml6b2fxaJVeKweXRiGn4irhqEXP6xMJP_LB5VyQxhAdXhpdpXl1oiKMNMNdPAqvGkDkLO4mQP-H6a7GIhNvpR1LaJqh8Y1jkCstbMwcf4YOO7MzkuAmuSeM03MxdU-oEJPbHnBUDPg233cAwK36L3Pnd54kb9o2TmCb_cMUEG1a6GKCY_IXnPzRuWOW_PKWe8LwPo0d4LpnlT6I9efCW7brv_q_9-cRiCiPSkQU2snlcgxg9WUMrLUBjRrq-lhfI18ap_4C_wH3XsGWu5Zu4syg8YQxGzRfzTgJGlDWAH_z3XiZLQv37Pg-Wzm_NMoV9w65iBC6D7SM1xY5lmPwC4zdisCtiDo
 
 #EXTINF:-1 tvg-id="haysiyet-11-bolum-izle" tvg-name="Haysiyet 11. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/haysiyet.jpg" group-title="Yeni Bölümler | Haysiyet", Haysiyet 11. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -281,11 +285,11 @@ https://streambox.xyz/hls/9c130b8e45c29b67aa312db49620bb0f/master.txt?s=1&d=
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-63-bolum-izle" tvg-name="Kalbim Sana Emanet 63. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 63. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/5bdbfc0955b5640b75c203db0fbcc848ce870ebc4e8cd097285d4232dde92030/6b17e65b/HFhweOk7XR0gGx__lDgdZLXFdSXkY1L-DZA7IqLpbXwaPMqzyTpV2Hv4MPfFXIVqhw1yh97RFNhwRqXkSqUAeA%3D%3D?uid=0&filename=KSE%2063.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=378802220&hid=c897e4444377871ca7df48a04725a323&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=5e2f6fd5ddf5656426a15be6782ee3cc
+https://downloader.disk.yandex.ru/disk/4f520f1ef0f1193acd772ffc265df600450b4966440df7beedcb46d99d21baec/6b189417/HFhweOk7XR0gGx__lDgdZLXFdSXkY1L-DZA7IqLpbXwaPMqzyTpV2Hv4MPfFXIVqhw1yh97RFNhwRqXkSqUAeA%3D%3D?uid=0&filename=KSE%2063.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=378802220&hid=c897e4444377871ca7df48a04725a323&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=5e2f6fd5ddf5656426a15be6782ee3cc
 
 #EXTINF:-1 tvg-id="masterchef-2026-157-bolum-izle-23-kasim" tvg-name="MasterChef Türkiye 2026 157. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 157. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/81127e1874c55225c61130a9c571d269779d7dfff641d9096a80de21308130f9/6b17d1b6/HFhweOk7XR0gGx__lDgdZFjGPvensCOhEit9KbqUgpOuBrB7CB673YAXjoKwCTSQpurIuq0IvvEBOG_leS6vCA%3D%3D?uid=0&filename=MAS%202026%20157%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3389589665&hid=73bdd2dd694803ad2b4fb62bd82dd139&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b3e6b493cc397f1178b7d637e64a75b2
+https://downloader.disk.yandex.ru/disk/7a04f85cde874864e78ab9c57bc46f3359c2d9bc47bceb6053c96314f551bd45/6b188518/HFhweOk7XR0gGx__lDgdZFjGPvensCOhEit9KbqUgpOuBrB7CB673YAXjoKwCTSQpurIuq0IvvEBOG_leS6vCA%3D%3D?uid=0&filename=MAS%202026%20157%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3389589665&hid=73bdd2dd694803ad2b4fb62bd82dd139&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b3e6b493cc397f1178b7d637e64a75b2
 
 #EXTINF:-1 tvg-id="alti-ustu-istanbul-22-bolum-izle" tvg-name="Altı Üstü İstanbul 22. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/alti-ustu-istanbul.jpg" group-title="Yeni Bölümler | Altı Üstü İstanbul", Altı Üstü İstanbul 22. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -295,17 +299,17 @@ https://www.youtube.com/watch?v=PXi--kg9PtM
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://eu1.tabii.com/apigateway/pbr/v1/media/712507/712506.m3u8
 
-#EXTINF:-1 tvg-id="uzak-sehir-74-bolum-izle-5" tvg-name="Uzak Şehir hd 74. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir hd", Uzak Şehir hd 74. Bölüm
+#EXTINF:-1 tvg-id="uzak-sehir-74-bolum-izle-5" tvg-name="Uzak Şehir 74. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir", Uzak Şehir 74. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=VX-ouUFkz5M
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-62-bolum-izle" tvg-name="Kalbim Sana Emanet 62. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 62. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/33e7419f7f3edfc1dceef640bc85d59962879df9a2e5ea21e35f0cb405cf262c/6b1801b1/HFhweOk7XR0gGx__lDgdZDNbH0vRLCtSXrwrwMBjUNvls21gZOWKvM7IBPSbex33fB5QnBcHnC3bJqfjz8_lnA%3D%3D?uid=0&filename=KSE%2062.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=428360912&hid=1d66ee92c6e6636c580cfd5c79822ffa&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=3fb458d636c356387a19abb6de6d1a2b
+https://downloader.disk.yandex.ru/disk/17e8683955d186ddaee46ad641f2f3eb19a52eba53b5194c1d2f7fd4be1dba36/6b18af3d/HFhweOk7XR0gGx__lDgdZDNbH0vRLCtSXrwrwMBjUNvls21gZOWKvM7IBPSbex33fB5QnBcHnC3bJqfjz8_lnA%3D%3D?uid=0&filename=KSE%2062.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=428360912&hid=1d66ee92c6e6636c580cfd5c79822ffa&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=3fb458d636c356387a19abb6de6d1a2b
 
 #EXTINF:-1 tvg-id="masterchef-2026-156-bolum-izle-22-kasim" tvg-name="MasterChef Türkiye 2026 156. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 156. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/31e4e025e0d8794cdc8cf7a99c80a508d67a1febf0f3a075d9d3bc055b7ec4ba/6b1801b3/HFhweOk7XR0gGx__lDgdZGaZwJQ9CvopD-xB7VvCCKOhvEZvawV8OxZwx5FMIacOgnt4_URWyWr9F91DbHnj4g%3D%3D?uid=0&filename=MAS%202026%20156%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3753129580&hid=291bf9d0ea0315a305440f3107787fe1&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=9ba2652bbfe37e6a7191c5de22e17dac
+https://downloader.disk.yandex.ru/disk/6a13a7d821170d63364560667d5b4e72e84250d41ad433a6333737c7a08d8f91/6b18af3f/HFhweOk7XR0gGx__lDgdZGaZwJQ9CvopD-xB7VvCCKOhvEZvawV8OxZwx5FMIacOgnt4_URWyWr9F91DbHnj4g%3D%3D?uid=0&filename=MAS%202026%20156%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3753129580&hid=291bf9d0ea0315a305440f3107787fe1&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=9ba2652bbfe37e6a7191c5de22e17dac
 
 #EXTINF:-1 tvg-id="daha-17-26-bolum-izle-01" tvg-name="Daha 17 26. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/daha-17.jpg" group-title="Yeni Bölümler | Daha 17", Daha 17 26. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -321,7 +325,7 @@ https://www.youtube.com/watch?v=qbj9gaAVicY
 
 #EXTINF:-1 tvg-id="masterchef-2026-155-bolum-izle-21-kasim" tvg-name="MasterChef Türkiye 2026 155. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 155. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/2541d38d66080eee131c600169c83d573a8c20f3ed3193a21d1a01b6998c6d25/6b17d1de/HFhweOk7XR0gGx__lDgdZPhqgq_XMZociTyHA4ERfD0GTQ0rVNBJi3vCrd0xJjWaRX391vSOd8r91Jt46jQV7g%3D%3D?uid=0&filename=MAS%202026%20155%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3407722626&hid=5bdbf87587b03ef5c2d9adf6d1d19d50&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=669553d13aec3ee16da709f6e5f68ac7
+https://downloader.disk.yandex.ru/disk/fc461023fa56d53cb91a98ebda524d126b2e92018c22e76ef5c99dc7a295634c/6b1890d2/HFhweOk7XR0gGx__lDgdZPhqgq_XMZociTyHA4ERfD0GTQ0rVNBJi3vCrd0xJjWaRX391vSOd8r91Jt46jQV7g%3D%3D?uid=0&filename=MAS%202026%20155%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3407722626&hid=5bdbf87587b03ef5c2d9adf6d1d19d50&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=669553d13aec3ee16da709f6e5f68ac7
 
 #EXTINF:-1 tvg-id="gonul-dagi-232-bolum-izle-full" tvg-name="Gönül Dağı 232. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/gonul-dagi.jpg" group-title="Yeni Bölümler | Gönül Dağı", Gönül Dağı 232. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -333,11 +337,11 @@ https://www.youtube.com/watch?v=dePIHBvGM8o
 
 #EXTINF:-1 tvg-id="baskalarinin-hayati-8-bolum-izle" tvg-name="Başkalarının Hayatı 8. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/baskalarinin-hayati.jpg" group-title="Yeni Bölümler | Başkalarının Hayatı", Başkalarının Hayatı 8. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://puhu-p3.mncdn.com/smil:baskalarininhayati_blm_8puhu_smil.smil/playlist.m3u8?st=s2rJAMjbWCrPrNBdw1iHlA&e=1796807420&r=2
+https://puhu-p3.mncdn.com/smil:baskalarininhayati_blm_8puhu_smil.smil/playlist.m3u8?st=7aoPsc7WUu1F7ELPi90o6Q&e=1796851852&r=2
 
 #EXTINF:-1 tvg-id="masterchef-2026-154-bolum-izle-20-kasim" tvg-name="MasterChef Türkiye 2026 154. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 154. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/d4a2d4ac09598288afee4746cd9ba3626135a925ea97930d851223dd5cf1eafd/6b17fcec/HFhweOk7XR0gGx__lDgdZN9BXOymNBAOet1AMddIVSmg1zo4q-VHgJ_xlnJ-83ro_3rX40ibPaQlUMgNv3dGSA%3D%3D?uid=0&filename=MAS%202026%20154%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=2997498967&hid=42267ee78d695ce7d1a4ef1884aee589&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=15b47c478cc4a68aa46841d611839ab8
+https://downloader.disk.yandex.ru/disk/88f674e226e5a8926f98bfaae4287e69fead9affcce4289e80966671d202c4b0/6b1886c0/HFhweOk7XR0gGx__lDgdZN9BXOymNBAOet1AMddIVSmg1zo4q-VHgJ_xlnJ-83ro_3rX40ibPaQlUMgNv3dGSA%3D%3D?uid=0&filename=MAS%202026%20154%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=2997498967&hid=42267ee78d695ce7d1a4ef1884aee589&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=15b47c478cc4a68aa46841d611839ab8
 
 #EXTINF:-1 tvg-id="tasacak-bu-deniz-39-bolum-full-izle" tvg-name="Taşacak Bu Deniz 39. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/tasacak-bu-deniz.jpg" group-title="Yeni Bölümler | Taşacak Bu Deniz", Taşacak Bu Deniz 39. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -349,11 +353,11 @@ https://vmcdn.ciner.com.tr/ht/2026/11/20/98E31E450C6D64BF1D426CBF7F93310B_1280x7
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-61-bolum-izle" tvg-name="Kalbim Sana Emanet 61. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 61. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/ce59c9e4a6f54aa2dbc10ff7a500fed19e91f2de917dffa504cfcef7622d299f/6b1801c2/HFhweOk7XR0gGx__lDgdZFwulzfp6AIzFAWiNWlQq7TayycZxVhP4IdpG_i9j2CEyEiJpX-nuqGluht906bDSw%3D%3D?uid=0&filename=KSE%2061.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=344976682&hid=ac42dba3637579c9b3ebca5a3ad06462&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=cc95ee46ba4b71d17c59b8ed3d4264ca
+https://downloader.disk.yandex.ru/disk/eafaeb43329c4accaec6c38ce75ec14b539e4d572551bd32216313827969593d/6b18af51/HFhweOk7XR0gGx__lDgdZFwulzfp6AIzFAWiNWlQq7TayycZxVhP4IdpG_i9j2CEyEiJpX-nuqGluht906bDSw%3D%3D?uid=0&filename=KSE%2061.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=344976682&hid=ac42dba3637579c9b3ebca5a3ad06462&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=cc95ee46ba4b71d17c59b8ed3d4264ca
 
 #EXTINF:-1 tvg-id="masterchef-2026-153-bolum-izle-19-kasim" tvg-name="MasterChef Türkiye 2026 153. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 153. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/8c7e4686b2da3bd3f67f1d4a7b8b0cff0ec745bd95bfe2a940b2056ee7657854/6b17d201/HFhweOk7XR0gGx__lDgdZCxQAd9XoHFPFO3OvodLFPzIEpWWg63nWcMG4Kakx0wcbPtFeDwmb_qSNY2KOuMc5g%3D%3D?uid=0&filename=MAS%202026%20153%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3336747805&hid=e110fc77d40605a587d9061a15e619f0&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ae7dcc1cb03bacca03f11a83183300b6
+https://downloader.disk.yandex.ru/disk/a15b66af1d9e7ee58a7be416a3a3f4ecaaf08798974e96caec586f29a8e915e9/6b189c54/HFhweOk7XR0gGx__lDgdZCxQAd9XoHFPFO3OvodLFPzIEpWWg63nWcMG4Kakx0wcbPtFeDwmb_qSNY2KOuMc5g%3D%3D?uid=0&filename=MAS%202026%20153%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3336747805&hid=e110fc77d40605a587d9061a15e619f0&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ae7dcc1cb03bacca03f11a83183300b6
 
 #EXTINF:-1 tvg-id="gunesin-dogdugu-yer-9-bolum-izle-full" tvg-name="Güneşin Doğduğu Yer 9. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/gunesin-dogdugu-yer.jpg" group-title="Yeni Bölümler | Güneşin Doğduğu Yer", Güneşin Doğduğu Yer 9. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -365,7 +369,7 @@ https://www.youtube.com/watch?v=FyZSYgQ27uU
 
 #EXTINF:-1 tvg-id="sevdigim-sensin-25-bolum-izle" tvg-name="Sevdiğim Sensin 25. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/sevdigim-sensin.jpg" group-title="Yeni Bölümler | Sevdiğim Sensin", Sevdiğim Sensin 25. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://puhu-p3.mncdn.com/smil:sevdigimsensin_blm25_puhu_smil.smil/playlist.m3u8?st=NYdmyp73WadOaf1IVxdeYA&e=1796807383&r=2
+https://puhu-p3.mncdn.com/smil:sevdigimsensin_blm25_puhu_smil.smil/playlist.m3u8?st=q210AomIBhhme55hYMVdwg&e=1796851863&r=2
 
 #EXTINF:-1 tvg-id="halef-43-bolum-final-izle-full" tvg-name="Halef: Köklerin Çağrısı 43. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/halef-koklerin-cagrisi.jpg" group-title="Yeni Bölümler | Halef: Köklerin Çağrısı", Halef: Köklerin Çağrısı 43. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -373,11 +377,11 @@ https://www.youtube.com/watch?v=rImDFRP0UZI
 
 #EXTINF:-1 tvg-id="masterchef-2026-152-bolum-izle-18-kasim" tvg-name="MasterChef Türkiye 2026 152. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 152. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/0e536c40db83f8702bdd2b6188d95b7a4febe38c1ffb0e44f82da40b3e0bd65e/6b17d210/HFhweOk7XR0gGx__lDgdZCeCGo9tBbo-muYqVmWnTzYkQaparMTUidV0q7FgMSUwso8zp7w9bkH7LFmxuyVlPA%3D%3D?uid=0&filename=MAS%202026%20152%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3281187039&hid=d3e5bbccca95e9d2670173af5cc05dd7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=639b97316824c2e3e78aa21b72c124d8
+https://downloader.disk.yandex.ru/disk/ad83ac6778be9da844b60b65c42e2618b69625977c41548b34e731d45270701b/6b189c53/HFhweOk7XR0gGx__lDgdZCeCGo9tBbo-muYqVmWnTzYkQaparMTUidV0q7FgMSUwso8zp7w9bkH7LFmxuyVlPA%3D%3D?uid=0&filename=MAS%202026%20152%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3281187039&hid=d3e5bbccca95e9d2670173af5cc05dd7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=639b97316824c2e3e78aa21b72c124d8
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-60-bolum-izle" tvg-name="Kalbim Sana Emanet 60. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 60. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/fe4434adf821aef3dbe529b77a68aaae1beda8a31a1c695241b2952bb138ff6d/6b1801ca/HFhweOk7XR0gGx__lDgdZDErf2cRJ9pwaV_KUgXSfKF_Un-0x5Ds8FNDu-EWEFsD1GfTh_Ca9EAOaPhyS1kgCQ%3D%3D?uid=0&filename=KSE%2060.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=373268590&hid=05d70cf1e5d8619e9e0f1dd3b1819384&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=521e5ab7ad9139078943261aabb49cad
+https://downloader.disk.yandex.ru/disk/5bf4bb3a51e0610bc805357d4d37ecf33c4e61ebc6c7012d321f730163027fe0/6b18af5c/HFhweOk7XR0gGx__lDgdZDErf2cRJ9pwaV_KUgXSfKF_Un-0x5Ds8FNDu-EWEFsD1GfTh_Ca9EAOaPhyS1kgCQ%3D%3D?uid=0&filename=KSE%2060.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=373268590&hid=05d70cf1e5d8619e9e0f1dd3b1819384&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=521e5ab7ad9139078943261aabb49cad
 
 #EXTINF:-1 tvg-id="sevdan-bir-ates-11-bolum-izle-full" tvg-name="Sevdan Bir Ateş 11. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/sevdan-bir-ates.jpg" group-title="Yeni Bölümler | Sevdan Bir Ateş", Sevdan Bir Ateş 11. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -385,15 +389,15 @@ https://vmcdn.ciner.com.tr/ht/2026/11/18/E9ACA55E179F575E75C689D48E2E2DC8_1280x7
 
 #EXTINF:-1 tvg-id="yeralti-23-bolum-izle-full" tvg-name="Yeraltı 23. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/yeralti.jpg" group-title="Yeni Bölümler | Yeraltı", Yeraltı 23. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://www.youtube.com/watch?v=otKUhTC_mP0
+https://video.twimg.com/amplify_video/2123153429560238081/pl/TaDMcclSATEGqYjj.m3u8?tag=29
 
 #EXTINF:-1 tvg-id="masterchef-2026-151-bolum-izle-17-kasim" tvg-name="MasterChef Türkiye 2026 151. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 151. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/39b5ecc728da338b736159a2a0ba40fc193acbf5d72219f9bb0e2821af90102e/6b17d223/HFhweOk7XR0gGx__lDgdZEVJ5AqWSz1ltrPi8aQpBPwEvShSnCvvXnm3bk9OcPFjM8D44RgmMaEYvbH0v3da5w%3D%3D?uid=0&filename=MAS%202026%20151%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3263383650&hid=edb490a60cd9d0da93a5178814dbc9de&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=1e29d91beb8d97296bbc27e52d72ce7b
+https://downloader.disk.yandex.ru/disk/7385c2316076bdfb9392f4c4a98637361d1f44cd35c537558cbcdfaa54051e0c/6b188d65/HFhweOk7XR0gGx__lDgdZEVJ5AqWSz1ltrPi8aQpBPwEvShSnCvvXnm3bk9OcPFjM8D44RgmMaEYvbH0v3da5w%3D%3D?uid=0&filename=MAS%202026%20151%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3263383650&hid=edb490a60cd9d0da93a5178814dbc9de&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=1e29d91beb8d97296bbc27e52d72ce7b
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-59-bolum-izle" tvg-name="Kalbim Sana Emanet 59. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 59. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/a78f42faad965bb2da76f544c08c871556652e8edf45fb9746ee28246275cc5a/6b1801cf/HFhweOk7XR0gGx__lDgdZLF7jbgt9QsTtcGAtVNxkBy4QgcYJd7EmAGo8vyhHM59er9B_t-NyCnH6HTRq-HaAw%3D%3D?uid=0&filename=KSE%2059.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=364540459&hid=6ebc4b4eae228fb5084d9633d6f5b284&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=a0e206528de23ff8ca8b3f2bbe0741f3
+https://downloader.disk.yandex.ru/disk/aaeed84c940c1bcf0fda26b8931e862c0cc20a76927ee1241912f92fd768fcf6/6b18af63/HFhweOk7XR0gGx__lDgdZLF7jbgt9QsTtcGAtVNxkBy4QgcYJd7EmAGo8vyhHM59er9B_t-NyCnH6HTRq-HaAw%3D%3D?uid=0&filename=KSE%2059.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=364540459&hid=6ebc4b4eae228fb5084d9633d6f5b284&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=a0e206528de23ff8ca8b3f2bbe0741f3
 
 #EXTINF:-1 tvg-id="tuzlu-kahve-11-bolum-izle" tvg-name="Tuzlu Kahve 11. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/tuzlu-kahve.jpg" group-title="Yeni Bölümler | Tuzlu Kahve", Tuzlu Kahve 11. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -413,11 +417,11 @@ https://www.youtube.com/watch?v=htIGhEPUVsA
 
 #EXTINF:-1 tvg-id="masterchef-2026-150-bolum-izle-16-kasim" tvg-name="MasterChef Türkiye 2026 150. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 150. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/98d16f57fab42a965b861b449ff8a632e467d580d06f9d12cc94f7e5c9117263/6b1801d6/HFhweOk7XR0gGx__lDgdZMozieo2SbqJg7ogYVYIR4p2B8m8mgqQWXjHMcmcrsH-5JfF6ctw9UcrvUQGOy9L_w%3D%3D?uid=0&filename=MAS%202026%20150%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3437570453&hid=0d01219e0b37fb1bbebc4f5dad8bb519&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=3e331f365a9ff51533452269b317d0b1
+https://downloader.disk.yandex.ru/disk/0db4ead7b3ac14216726a225261c91fefafa9f846c8dfd0692270dee1ca8aa11/6b189b05/HFhweOk7XR0gGx__lDgdZMozieo2SbqJg7ogYVYIR4p2B8m8mgqQWXjHMcmcrsH-5JfF6ctw9UcrvUQGOy9L_w%3D%3D?uid=0&filename=MAS%202026%20150%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3437570453&hid=0d01219e0b37fb1bbebc4f5dad8bb519&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=3e331f365a9ff51533452269b317d0b1
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-58-bolum-izle" tvg-name="Kalbim Sana Emanet 58. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 58. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/efa1cc44bffb97152fe3dbbeb5bd1578692fbb512f8613609fb5ff3e99d3d84b/6b1801d7/HFhweOk7XR0gGx__lDgdZLCbI4g35bVWHaiURZxTHYhfkwiGCq9kPjAMaNw1VA8wtpfNXdInCumVActGQ9vtoQ%3D%3D?uid=0&filename=KSE%2058.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=376308706&hid=bb643d54553506d3fbd37004fc53799a&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=59fa6800eff50f88bda552db983b3057
+https://downloader.disk.yandex.ru/disk/117a0a0574df1fa941f6b441c8a2585a840822cdb68ad658e553cc9300c36ec4/6b18af6b/HFhweOk7XR0gGx__lDgdZLCbI4g35bVWHaiURZxTHYhfkwiGCq9kPjAMaNw1VA8wtpfNXdInCumVActGQ9vtoQ%3D%3D?uid=0&filename=KSE%2058.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=376308706&hid=bb643d54553506d3fbd37004fc53799a&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=59fa6800eff50f88bda552db983b3057
 
 #EXTINF:-1 tvg-id="alti-ustu-istanbul-21-bolum-izle-full" tvg-name="Altı Üstü İstanbul 21. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/alti-ustu-istanbul.jpg" group-title="Yeni Bölümler | Altı Üstü İstanbul", Altı Üstü İstanbul 21. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -427,33 +431,33 @@ https://www.youtube.com/watch?v=lc3tDzLoWP8
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=eG-FDHwdA8E
 
-#EXTINF:-1 tvg-id="uzak-sehir-73-bolum-izle-5" tvg-name="Uzak Şehir hd 73. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir hd", Uzak Şehir hd 73. Bölüm
+#EXTINF:-1 tvg-id="uzak-sehir-73-bolum-izle-5" tvg-name="Uzak Şehir 73. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir", Uzak Şehir 73. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=ZiLidv3tehw
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-57-bolum-izle" tvg-name="Kalbim Sana Emanet 57. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 57. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/63ab833689b3ce91e1811a2196b0d236e43aae999a77a98147de757f790564b0/6b1801dc/HFhweOk7XR0gGx__lDgdZK6mnk7bqTtG1cRo6ho0GnYnnmzdjX-kPolsAd2VYU-s9Wfe_URzCu_MvuaqehOnQQ%3D%3D?uid=0&filename=KSE%2057.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=407126865&hid=6b5b4a0702367890d1f821d945fe755d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=129ff287a47a1427615b3c825a2268b8
+https://downloader.disk.yandex.ru/disk/670e59aec42f73751b9934a0135cf01cbabc6997be26356e54fd318df465d087/6b18af70/HFhweOk7XR0gGx__lDgdZK6mnk7bqTtG1cRo6ho0GnYnnmzdjX-kPolsAd2VYU-s9Wfe_URzCu_MvuaqehOnQQ%3D%3D?uid=0&filename=KSE%2057.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=407126865&hid=6b5b4a0702367890d1f821d945fe755d&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=129ff287a47a1427615b3c825a2268b8
 
 #EXTINF:-1 tvg-id="masterchef-2026-149-bolum-izle-15-kasim" tvg-name="MasterChef Türkiye 2026 149. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 149. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/81ee8f20cf04f0595090715ea3d532a1f81a2ccb6b4adbc7c28514f7fcec6b73/6b17d23d/HFhweOk7XR0gGx__lDgdZO04BZRAHOEpqQgIPCuKMoMsbkxggrm5ALeDeDojXxCN7CnhjWYDPa45TwLDQZam3A%3D%3D?uid=0&filename=MAS%202026%20149%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3174924472&hid=42bb71a6df7ac87a0823efa54468580b&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b5d547a61445f903a5869ba6d9df270a
+https://downloader.disk.yandex.ru/disk/69891ef0dd494cf4cf7cccb1b827799be3b33dd6e106407405258c00d1ae623f/6b18af73/HFhweOk7XR0gGx__lDgdZO04BZRAHOEpqQgIPCuKMoMsbkxggrm5ALeDeDojXxCN7CnhjWYDPa45TwLDQZam3A%3D%3D?uid=0&filename=MAS%202026%20149%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3174924472&hid=42bb71a6df7ac87a0823efa54468580b&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b5d547a61445f903a5869ba6d9df270a
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-56-bolum-izle" tvg-name="Kalbim Sana Emanet 56. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 56. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/52c689ffbe4ac9b0799789e7a8e8f2d4d080a5548153b45c873a8895e38e2184/6b17fdd1/HFhweOk7XR0gGx__lDgdZAeZxxew3-BrpEf_YX8GO-kL2nVhn1CcvQS2L_ZO1XtNcPvAu5ELUjmteU2F97ymvA%3D%3D?uid=0&filename=KSE%2056.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=401231856&hid=8d29f872618b8136647be7a3f063e8a6&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=694b7e7ddf4e51468349bb0ac53a88ff
+https://downloader.disk.yandex.ru/disk/f652f2e656409b53936cb8346032aedcfcb3ea74c262cb721b48ba90019f53e9/6b18af76/HFhweOk7XR0gGx__lDgdZAeZxxew3-BrpEf_YX8GO-kL2nVhn1CcvQS2L_ZO1XtNcPvAu5ELUjmteU2F97ymvA%3D%3D?uid=0&filename=KSE%2056.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=401231856&hid=8d29f872618b8136647be7a3f063e8a6&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=694b7e7ddf4e51468349bb0ac53a88ff
 
 #EXTINF:-1 tvg-id="zerhun-70-bolum-izle" tvg-name="Zerhun 70. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/zerhun.jpg" group-title="Yeni Bölümler | Zerhun", Zerhun 70. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/59a13e6362909826e898a70ac8d975db313cfba95a5af1230035224f8efb7c72/6b1801e2/HFhweOk7XR0gGx__lDgdZAIDvGErh8uZmg5-FrrYDzKkdTWSAUMDgeSGBMET9-e0UaBXfFNUX5IzefMJhELMbA%3D%3D?uid=0&filename=ZER%2070.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=249631094&hid=cea40d617b8a3306f416b69c1bf47617&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=8a8d4876849324b51a5c7e39fbe48063
+https://downloader.disk.yandex.ru/disk/aa88f63adee01640ba853fe61ca7ec5b74e07f4b5739ec113233c9bccb01de7a/6b18af7a/HFhweOk7XR0gGx__lDgdZAIDvGErh8uZmg5-FrrYDzKkdTWSAUMDgeSGBMET9-e0UaBXfFNUX5IzefMJhELMbA%3D%3D?uid=0&filename=ZER%2070.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=249631094&hid=cea40d617b8a3306f416b69c1bf47617&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=8a8d4876849324b51a5c7e39fbe48063
 
 #EXTINF:-1 tvg-id="sakli-bahar-79-bolum-izle" tvg-name="Saklı Bahar 79. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/sakli-bahar3612.jpg" group-title="Yeni Bölümler | Saklı Bahar", Saklı Bahar 79. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/668d4a59b2c759a9eeb72c0862b2ccdc9635ac56ef4ae295adbb13a4f8e3148e/6b1801e4/HFhweOk7XR0gGx__lDgdZNZT4D9EZ2viUeY2v6GrDPr2wCz-_9rKqZz8XTBpIhMyOW0Pr-o-cbRaQe5HVi0b8A%3D%3D?uid=0&filename=SKL%2079.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=388053113&hid=1661d32b464041a346e594a6c76c55c4&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=6d9e39e91538091d4f0cdde1746004c8
+https://downloader.disk.yandex.ru/disk/d1bdd8732badbfc96de0d4e41a74043ea91fe966726c0eaa994e2fe23306354d/6b18af7c/HFhweOk7XR0gGx__lDgdZNZT4D9EZ2viUeY2v6GrDPr2wCz-_9rKqZz8XTBpIhMyOW0Pr-o-cbRaQe5HVi0b8A%3D%3D?uid=0&filename=SKL%2079.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=388053113&hid=1661d32b464041a346e594a6c76c55c4&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=6d9e39e91538091d4f0cdde1746004c8
 
 #EXTINF:-1 tvg-id="yildizlar-kadar-yakin-25-bolum-izle" tvg-name="Yıldızlar Kadar Yakın 25. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/yildizlar-kadar-yakin6258.jpg" group-title="Yeni Bölümler | Yıldızlar Kadar Yakın", Yıldızlar Kadar Yakın 25. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/5d914b5a8200f5ca7bf877f0bdd252e9e26f6e4395a43370680b5e7f1542ac84/6b1801e5/HFhweOk7XR0gGx__lDgdZKom2gU0_DPdF-EPsbjByvyLhEIzox6hPP8D_hg5hxbyrbgTp9pnYssfeukBR2A2Eg%3D%3D?uid=0&filename=YKY%2025.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=269488619&hid=486e7919f54a35c97b2c4806fde1aa12&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b996622d3843cde8a63dc5907f0e9882
+https://downloader.disk.yandex.ru/disk/156c1e9fbdab437f34fe0109d2d03f23ade6a4bb131e54bfb552f60a3888af75/6b18af7f/HFhweOk7XR0gGx__lDgdZKom2gU0_DPdF-EPsbjByvyLhEIzox6hPP8D_hg5hxbyrbgTp9pnYssfeukBR2A2Eg%3D%3D?uid=0&filename=YKY%2025.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=269488619&hid=486e7919f54a35c97b2c4806fde1aa12&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=b996622d3843cde8a63dc5907f0e9882
 
 #EXTINF:-1 tvg-id="teskilat-193-bolum-izle-2" tvg-name="Teşkilat 193. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/teskilat.jpg" group-title="Yeni Bölümler | Teşkilat", Teşkilat 193. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -465,7 +469,7 @@ https://streambox.xyz/hls/db7fa60edcf20b8430cc5bf2963d4ce3/master.txt?s=1&d=
 
 #EXTINF:-1 tvg-id="masterchef-2026-148-bolum-izle-14-kasim" tvg-name="MasterChef Türkiye 2026 148. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 148. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/243fc4082cf81499a08020aa9b2518eb285df356f7f9a805ce08317398410ec9/6b17d108/HFhweOk7XR0gGx__lDgdZINhQm17Hj1dklefboNQ4DX40EiDEJfvKG_9EX4bnw8sPzIBEsIXeH5rGrqwE_g5DQ%3D%3D?uid=0&filename=MAS%202026%20148%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3280519468&hid=9337d45c4c358f997ed8661a503d6be7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=6b7192baacb9a044181192c4e19768b7
+https://downloader.disk.yandex.ru/disk/a1888bfa4fe5af1d2fe3e75d91afd4a21301f1e462e7d173fa5c7652b1fb4c20/6b18af84/HFhweOk7XR0gGx__lDgdZINhQm17Hj1dklefboNQ4DX40EiDEJfvKG_9EX4bnw8sPzIBEsIXeH5rGrqwE_g5DQ%3D%3D?uid=0&filename=MAS%202026%20148%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3280519468&hid=9337d45c4c358f997ed8661a503d6be7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=6b7192baacb9a044181192c4e19768b7
 
 #EXTINF:-1 tvg-id="gonul-dagi-231-bolum-izle" tvg-name="Gönül Dağı 231. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/gonul-dagi.jpg" group-title="Yeni Bölümler | Gönül Dağı", Gönül Dağı 231. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -473,7 +477,7 @@ https://www.youtube.com/watch?v=IAX7Fchdt6M
 
 #EXTINF:-1 tvg-id="baskalarinin-hayati-7-bolum-izle" tvg-name="Başkalarının Hayatı 7. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/baskalarinin-hayati.jpg" group-title="Yeni Bölümler | Başkalarının Hayatı", Başkalarının Hayatı 7. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://puhu-p3.mncdn.com/smil:baskalarininhayati_blm_7puhu_smil.smil/playlist.m3u8?st=8IT6brwAXEkhSmQuCXfd1Q&e=1796807469&r=2
+https://puhu-p3.mncdn.com/smil:baskalarininhayati_blm_7puhu_smil.smil/playlist.m3u8?st=m4punbD94phCQ3FfAc_jfQ&e=1796851911&r=2
 
 #EXTINF:-1 tvg-id="guller-ve-gunahlar-41-bolum-izle-9" tvg-name="Güller ve Günahlar 41. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/guller-ve-gunahlar.jpg" group-title="Yeni Bölümler | Güller ve Günahlar", Güller ve Günahlar 41. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -481,7 +485,7 @@ https://www.youtube.com/watch?v=77t4jhJ9DyM
 
 #EXTINF:-1 tvg-id="masterchef-2026-147-bolum-izle-13-kasim" tvg-name="MasterChef Türkiye 2026 147. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 147. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/d5b96451714a40271d3e81c39fe7836ef3e32935a3f12f6772f3ba7c3cbfb7a3/6b17d251/HFhweOk7XR0gGx__lDgdZBXaxwgYqkw5QcCkh4oPY_C9DrpugG2zQbjD6kv5wVbKjWhCoa0NR-E0bcc1RyeWAg%3D%3D?uid=0&filename=MAS%202026%20147%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3166050473&hid=7c0a002d6038b61d869d86a160d91bbd&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=233d0696857e86be0bd111f6f4a5bc90
+https://downloader.disk.yandex.ru/disk/dfcb28d5f402f5cf04daabb534ccbf2269665e367736aaa15011fa5ef88886c0/6b1899cf/HFhweOk7XR0gGx__lDgdZBXaxwgYqkw5QcCkh4oPY_C9DrpugG2zQbjD6kv5wVbKjWhCoa0NR-E0bcc1RyeWAg%3D%3D?uid=0&filename=MAS%202026%20147%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3166050473&hid=7c0a002d6038b61d869d86a160d91bbd&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=233d0696857e86be0bd111f6f4a5bc90
 
 #EXTINF:-1 tvg-id="kizilcik-serbeti-146-bolum-izle" tvg-name="Kızılcık Şerbeti 146. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kizilcik-serbeti-son-bolum-izle.jpg" group-title="Yeni Bölümler | Kızılcık Şerbeti", Kızılcık Şerbeti 146. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -497,7 +501,7 @@ https://streambox.xyz/hls/dfdc66676ba56c062fd97f3e57de3470/master.txt?s=1&d=
 
 #EXTINF:-1 tvg-id="masterchef-2026-145-bolum-izle-11-kasim" tvg-name="MasterChef Türkiye 2026 145. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 145. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/1c0e3dd681ecfe2bdad169a5696f5ee239e5884fcf8012f478db27c9a35394b9/6b17d197/HFhweOk7XR0gGx__lDgdZNMUg-KXoo9rFDmpz8BvyO3cEkLn--tOi_GSkgT7VSW1Bg0bEFZW3QPbGj3vLJgJ5g%3D%3D?uid=0&filename=MAS%202026%20145%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3539969046&hid=bb40489a5300593eb0cef9c27695660f&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ffc8b2b867127cd50276ccbdd66aa9f4
+https://downloader.disk.yandex.ru/disk/639ebfc2cf45cf50fff3cac6f6d6f17912240e8afa6c73061c04246cdfe02d07/6b188565/HFhweOk7XR0gGx__lDgdZNMUg-KXoo9rFDmpz8BvyO3cEkLn--tOi_GSkgT7VSW1Bg0bEFZW3QPbGj3vLJgJ5g%3D%3D?uid=0&filename=MAS%202026%20145%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3539969046&hid=bb40489a5300593eb0cef9c27695660f&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=ffc8b2b867127cd50276ccbdd66aa9f4
 
 #EXTINF:-1 tvg-id="halef-42-bolum-izle" tvg-name="Halef: Köklerin Çağrısı 42. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/halef-koklerin-cagrisi.jpg" group-title="Yeni Bölümler | Halef: Köklerin Çağrısı", Halef: Köklerin Çağrısı 42. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -505,11 +509,11 @@ https://www.youtube.com/watch?v=5HAZhqug8xc
 
 #EXTINF:-1 tvg-id="sevdigim-sensin-24-bolum-izle" tvg-name="Sevdiğim Sensin 24. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/sevdigim-sensin.jpg" group-title="Yeni Bölümler | Sevdiğim Sensin", Sevdiğim Sensin 24. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://puhu-p3.mncdn.com/smil:sevdigimsensin_blm24_puhu_smil.smil/playlist.m3u8?st=ljsxCnbR0AyP1TTNtUGh5Q&e=1796807479&r=2
+https://puhu-p3.mncdn.com/smil:sevdigimsensin_blm24_puhu_smil.smil/playlist.m3u8?st=M2RYSd7I4nvJlDz7d_uFBA&e=1796851923&r=2
 
 #EXTINF:-1 tvg-id="masterchef-2026-146-bolum-izle-12-kasim" tvg-name="MasterChef Türkiye 2026 146. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 146. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/f132e5d5ddf9953fcf92fb9dee58f86058005b1808ee0f6928703d676609b8e6/6b17d250/HFhweOk7XR0gGx__lDgdZO-tDfoCbRISGxR-hER53pcg5NPGM5Ttq4le8I8x6Wj2-EAFvUgfDGCqlY706VcYbQ%3D%3D?uid=0&filename=MAS%202026%20146%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3150024311&hid=8e0505c736fe83dcd0b3a2528564c11c&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fdafffbb7afca481f6ab9c66d8675c40
+https://downloader.disk.yandex.ru/disk/56ee313520f48bf00752e6f7ffcfeead50cf8a08afabed21b1c8d40e5eb9cad2/6b189b0e/HFhweOk7XR0gGx__lDgdZO-tDfoCbRISGxR-hER53pcg5NPGM5Ttq4le8I8x6Wj2-EAFvUgfDGCqlY706VcYbQ%3D%3D?uid=0&filename=MAS%202026%20146%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3150024311&hid=8e0505c736fe83dcd0b3a2528564c11c&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=fdafffbb7afca481f6ab9c66d8675c40
 
 #EXTINF:-1 tvg-id="sevdan-bir-ates-10-bolum-full-izle" tvg-name="Sevdan Bir Ateş 10. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/sevdan-bir-ates.jpg" group-title="Yeni Bölümler | Sevdan Bir Ateş", Sevdan Bir Ateş 10. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -517,15 +521,15 @@ https://vmcdn.ciner.com.tr/ht/2026/11/12/213C417FCF012367239DC34D46CF4C9E_1280x7
 
 #EXTINF:-1 tvg-id="yeralti-22-bolum-izle-full" tvg-name="Yeraltı 22. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/yeralti.jpg" group-title="Yeni Bölümler | Yeraltı", Yeraltı 22. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://www.youtube.com/watch?v=F31g2vrWogc
+https://streambox.xyz/hls/05ab9f86d144d0fe22450b630e496c73/master.txt?s=1&d=
 
 #EXTINF:-1 tvg-id="masterchef-2026-144-bolum-izle-10-kasim" tvg-name="MasterChef Türkiye 2026 144. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 144. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/afa8740330f4674d33dba45f5bf3787ab7c864b2faa6f78162165c853165d732/6b17d24e/HFhweOk7XR0gGx__lDgdZDfSFOyJsqb9uX9qPEshAfEX-GlZE76hAT4-9Pa9mxYu6o6dn17o9L8133GF6j3eFQ%3D%3D?uid=0&filename=MAS%202026%20144%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3193634921&hid=ff3f3cb5795d8d1c7669fce361b48b80&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=be99dc9e42f246d3ecdfbe93521f4781
+https://downloader.disk.yandex.ru/disk/8878dcd6461479484095bd6230c31a387115c6a0bf36b387d2963fd65f169ead/6b187d40/HFhweOk7XR0gGx__lDgdZDfSFOyJsqb9uX9qPEshAfEX-GlZE76hAT4-9Pa9mxYu6o6dn17o9L8133GF6j3eFQ%3D%3D?uid=0&filename=MAS%202026%20144%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3193634921&hid=ff3f3cb5795d8d1c7669fce361b48b80&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=be99dc9e42f246d3ecdfbe93521f4781
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-54-bolum-izle" tvg-name="Kalbim Sana Emanet 54. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 54. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/d667b57c71b0c35b7298ebdd7f8ea9c1b2d9ca1235e8de021480662f26174a77/6b180200/HFhweOk7XR0gGx__lDgdZL4CZ7F_6sqFvHuJBsr5AmXAsMGw2HlL2UJN8bNSnvtr_OvWz6jYqKB-JpNSiBhsKg%3D%3D?uid=0&filename=KSE%2054.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=396192460&hid=0adc8f4e24f34111194514af1d910587&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=c29c27413fcd4b1766a65c60caed70fd
+https://downloader.disk.yandex.ru/disk/09940a5af3798b68d8820722282371266d69397dfbfb9689bd53263d1edf53d2/6b188011/HFhweOk7XR0gGx__lDgdZL4CZ7F_6sqFvHuJBsr5AmXAsMGw2HlL2UJN8bNSnvtr_OvWz6jYqKB-JpNSiBhsKg%3D%3D?uid=0&filename=KSE%2054.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=396192460&hid=0adc8f4e24f34111194514af1d910587&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=c29c27413fcd4b1766a65c60caed70fd
 
 #EXTINF:-1 tvg-id="tuzlu-kahve-10-bolum-izle" tvg-name="Tuzlu Kahve 10. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/tuzlu-kahve.jpg" group-title="Yeni Bölümler | Tuzlu Kahve", Tuzlu Kahve 10. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
@@ -545,17 +549,13 @@ https://streambox.xyz/hls/717da0a0f68383ec576be5a577760bb1/master.txt?s=1&d=
 
 #EXTINF:-1 tvg-id="kalbim-sana-emanet-53-bolum-izle" tvg-name="Kalbim Sana Emanet 53. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/kalbim-sana-emanet-son-bolum-izle3278.jpg" group-title="Yeni Bölümler | Kalbim Sana Emanet", Kalbim Sana Emanet 53. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/89a636690ea56e5f1cb4dbb846ca793f22b3773e4ad5afd8056f50905e7c712f/6b180207/HFhweOk7XR0gGx__lDgdZLGjNtDvAUFvYEVvvJLtvMljcHYZyDPlf9FqKmHMfkag4w2JNWIO_9fVqLM4Uxa4og%3D%3D?uid=0&filename=KSE%2053.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=379373297&hid=243620fd5ab97954f17bf7c50bbc7d45&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=f6f290c567a8d6a54664818795a2cb53
+https://downloader.disk.yandex.ru/disk/2984dd11d997bd40c49a2bf7dfdb6ce7ba11535afa41ea85aacc99833b1003a0/6b18926b/HFhweOk7XR0gGx__lDgdZLGjNtDvAUFvYEVvvJLtvMljcHYZyDPlf9FqKmHMfkag4w2JNWIO_9fVqLM4Uxa4og%3D%3D?uid=0&filename=KSE%2053.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=379373297&hid=243620fd5ab97954f17bf7c50bbc7d45&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=f6f290c567a8d6a54664818795a2cb53
 
 #EXTINF:-1 tvg-id="masterchef-2026-143-bolum-izle-9-kasim" tvg-name="MasterChef Türkiye 2026 143. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/masterchef-turkiye-20263515.jpg" group-title="Yeni Bölümler | MasterChef Türkiye 2026", MasterChef Türkiye 2026 143. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://downloader.disk.yandex.ru/disk/f074de36a315510d61eefebee10ed5d45ce8137a17b7286dc6e3c1459d286097/6b17ea12/HFhweOk7XR0gGx__lDgdZHkdQboVnhw7Jb2Ia0H7vboeE6qhzmV1AQIa4Z5dcvwgU6q53zPRG3Re8LdhBC1F4w%3D%3D?uid=0&filename=MAS%202026%20143%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3150922152&hid=e3c39c4a60a6a5890872df51106f88c7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=8060a7e00895d99eb29f865d5795a1e2
+https://downloader.disk.yandex.ru/disk/50a0eedfd5227b64178b909c9217a66cd7df071591a711f401d38d8896952b72/6b1886a3/HFhweOk7XR0gGx__lDgdZHkdQboVnhw7Jb2Ia0H7vboeE6qhzmV1AQIa4Z5dcvwgU6q53zPRG3Re8LdhBC1F4w%3D%3D?uid=0&filename=MAS%202026%20143%20TEK.mp4&disposition=attachment&hash=&limit=0&content_type=video%2Fmp4&owner_uid=0&fsize=3150922152&hid=e3c39c4a60a6a5890872df51106f88c7&media_type=video&tknv=v3&is_direct_zip_experiment=1&etag=8060a7e00895d99eb29f865d5795a1e2
 
 #EXTINF:-1 tvg-id="alti-ustu-istanbul-20-bolum-izle" tvg-name="Altı Üstü İstanbul 20. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/alti-ustu-istanbul.jpg" group-title="Yeni Bölümler | Altı Üstü İstanbul", Altı Üstü İstanbul 20. Bölüm
 #EXTVLCOPT:http-referrer=https://tvdiziler.tv/
 https://www.youtube.com/watch?v=leTOmNXBWLo
-
-#EXTINF:-1 tvg-id="uzak-sehir-72-bolum-izle-5" tvg-name="Uzak Şehir hd 72. Bölüm" tvg-logo="https://tvdiziler.tv/uploads/series/thumb/uzak-sehir.jpg" group-title="Yeni Bölümler | Uzak Şehir hd", Uzak Şehir hd 72. Bölüm
-#EXTVLCOPT:http-referrer=https://tvdiziler.tv/
-https://www.youtube.com/watch?v=-Krd5vGkHZs
 
