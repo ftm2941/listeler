@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="superlig_kasimpasa-1-1-goztepe-mac-ozeti" tvg-name="Kasımpaşa Göztepe" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515867.jpg" group-title="Süper Lig Özetleri",Kasımpaşa Göztepe (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/8/0b/92e6/ligtvcomtr_tauri_ozt_20262027_14_kas_goz_7ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_besiktas-6-2-samsunspor-mac-ozeti" tvg-name="Beşiktaş Samsunspor" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515862.jpg" group-title="Süper Lig Özetleri",Beşiktaş Samsunspor (Maç Özeti)
 https://dt-vod-beinsports.akamaized.net/3/be/93ae/ligtvcomtr_tauri_ozt_20262027_14_bjk_sam_v2_7ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_genclerbirligi-0-0-eyupspor-mac-ozeti" tvg-name="Gençlerbirliği Eyüpspor" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515865.jpg" group-title="Süper Lig Özetleri",Gençlerbirliği Eyüpspor (Maç Özeti)
