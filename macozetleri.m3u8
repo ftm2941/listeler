@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="superlig_caykur-rizespor-2-0-istanbul-basaksehir-mac-ozeti" tvg-name="Çaykur Rizespor İstanbul Başakşehir" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig Özetleri",Çaykur Rizespor İstanbul Başakşehir (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/8/65/0c27/ligtvcomtr_tauri_ozt_20262027_15_rize_bas_15h_13ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_fenerbahce-3-1-trabzonspor-mac-ozeti" tvg-name="Fenerbahçe Trabzonspor" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515874.jpg" group-title="Süper Lig Özetleri",Fenerbahçe Trabzonspor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/9/4b/ab18/ligtvcomtr_tauri_ozt_20262027_15_fb_ts_15h_v2_13ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_goztepe-3-1-ittifak-holding-konyaspor-mac-ozeti" tvg-name="Göztepe Tümosan Konyaspor" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515876.jpg" group-title="Süper Lig Özetleri",Göztepe Tümosan Konyaspor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/3/0f/d47b/ligtvcomtr_tauri_ozt_20262027_15_goz_kon_15h_13ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
+#EXTINF:-1 tvg-id="superlig_kocaelispor-2-1-genclerbirligi-mac-ozeti" tvg-name="Kocaelispor Gençlerbirliği" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig Özetleri",Kocaelispor Gençlerbirliği (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/c/09/08f6/ligtvcomtr_tauri_ozt_20262027_15_koca_genc_13ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_bsb-erzurumspor-0-1-kasimpasa-mac-ozeti" tvg-name="Erzurumspor FK Kasımpaşa" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515872.jpg" group-title="Süper Lig Özetleri",Erzurumspor FK Kasımpaşa (Maç Özeti)
 https://dt-vod-beinsports.akamaized.net/5/f0/adb3/ligtvcomtr_tauri_ozt_20262027_15_erz_kas_12ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_corendon-alanyaspor-1-2-samsunspor-mac-ozeti" tvg-name="Corendon Alanyaspor Samsunspor" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515870.jpg" group-title="Süper Lig Özetleri",Corendon Alanyaspor Samsunspor (Maç Özeti)
