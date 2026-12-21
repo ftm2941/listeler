@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="superlig_trabzonspor-0-1-kocaelispor-mac-ozeti" tvg-name="Trabzonspor Kocaelispor" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="Süper Lig Özetleri",Trabzonspor Kocaelispor (Maç Özeti)
+https://dt-vod-beinsports.akamaized.net/3/ab/d95e/ligtvcomtr_tauri_ozt_20262027_16_ts_koca_16h_21ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_besiktas-3-0-caykur-rizespor-mac-ozeti" tvg-name="Beşiktaş Çaykur Rizespor" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515880.jpg" group-title="Süper Lig Özetleri",Beşiktaş Çaykur Rizespor (Maç Özeti)
 https://dt-vod-beinsports.akamaized.net/2/5f/e28f/ligtvcomtr_tauri_ozt_20262027_16_bjk_rize_16h_20ara_ip.mp4?hdnts=test~hmac=2c7e463584e68e56486c0e2a12ab02f5f83671f194ddf5212e569d52c051e80c
 #EXTINF:-1 tvg-id="superlig_genclerbirligi-2-1-corumspor-mac-ozeti" tvg-name="Gençlerbirliği Arca Çorum FK" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515882.jpg" group-title="Süper Lig Özetleri",Gençlerbirliği Arca Çorum FK (Maç Özeti)
