@@ -2,7 +2,7 @@ import re
 import requests
 from urllib.parse import urljoin
 
-BASE_DOMAIN_PREFIX = "https://andro.evrenesoglu"
+BASE_DOMAIN_PREFIX = "https://andro.lordy299"
 BASE_DOMAIN_SUFFIX = ".click"
 
 START_INDEX = 101
