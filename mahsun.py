@@ -2,10 +2,10 @@ import re
 import requests
 from urllib.parse import urljoin
 
-BASE_DOMAIN_PREFIX = "https://andro.lordy299"
+BASE_DOMAIN_PREFIX = "https://andro.lordy"
 BASE_DOMAIN_SUFFIX = ".click"
 
-START_INDEX = 0
+START_INDEX = 299
 MAX_TRY_COUNT = 30  
 
 # Çıktı dosyasının adını kanallar.m3u8 olarak güncelledik
